@@ -1,0 +1,3 @@
+# MachineMedic Desktop - everything needed to build MachineMedic.exe
+-r requirements.txt
+pyinstaller==6.16.0

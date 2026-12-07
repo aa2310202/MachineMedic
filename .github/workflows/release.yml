@@ -1,0 +1,51 @@
+# SPDX-License-Identifier: MIT
+name: Release
+
+# Pushing a version tag (v1.4.0, v1.5.0-rc1, ...) builds MachineMedic.exe and
+# attaches it, together with the manual, to the GitHub release of that tag.
+# The release is created if it does not exist yet; if you created it in the
+# web interface first, the files are added to it.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build MachineMedic.exe and publish
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the pinned packages
+        run: python -m pip install -r desktop/requirements-build.txt
+      - name: Tests (offscreen Qt, simulator; also tools/test_mmproto.py)
+        run: python -I desktop/tests/run_all.py
+      - name: Build MachineMedic.exe
+        run: python -m PyInstaller desktop/MachineMedic.spec --noconfirm --clean --log-level WARN --distpath dist --workpath build
+      - name: Self-check of the built exe
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath dist/MachineMedic.exe -ArgumentList @("--selfcheck", "selfcheck.json") -PassThru -Wait
+          Get-Content selfcheck.json
+          if ($p.ExitCode -ne 0) { exit 1 }
+      - name: Publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          files="dist/MachineMedic.exe docs/manual/MachineMedic-Manual.pdf"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" $files --clobber
+          else
+            gh release create "$TAG" $files --verify-tag --title "MachineMedic ${TAG#v}" --generate-notes
+          fi

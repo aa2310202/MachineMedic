@@ -1,0 +1,276 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "STATUS",
+    "rect": [
+     256,
+     114,
+     1149,
+     195
+    ]
+   },
+   {
+    "title": "SETUP",
+    "rect": [
+     256,
+     321,
+     1149,
+     281
+    ]
+   },
+   {
+    "title": "MACHINE HEALTH",
+    "rect": [
+     256,
+     651,
+     379,
+     268
+    ]
+   },
+   {
+    "title": "TOP FINDINGS",
+    "rect": [
+     647,
+     651,
+     758,
+     268
+    ]
+   },
+   {
+    "title": "ISO ZONE",
+    "rect": [
+     256,
+     931,
+     278,
+     113
+    ]
+   },
+   {
+    "title": "SPEED",
+    "rect": [
+     546,
+     931,
+     279,
+     113
+    ]
+   },
+   {
+    "title": "ANOMALY",
+    "rect": [
+     837,
+     931,
+     278,
+     113
+    ]
+   },
+   {
+    "title": "SENSORS USED",
+    "rect": [
+     1127,
+     931,
+     278,
+     113
+    ]
+   },
+   {
+    "title": "NOT ASSESSABLE",
+    "rect": [
+     256,
+     1667,
+     1149,
+     230
+    ]
+   },
+   {
+    "title": "ALARMS",
+    "rect": [
+     256,
+     1909,
+     569,
+     429
+    ]
+   },
+   {
+    "title": "HEALTHY BASELINE",
+    "rect": [
+     837,
+     1909,
+     568,
+     429
+    ]
+   },
+   {
+    "title": "THRESHOLDS \u00b7 PROFILE 1",
+    "rect": [
+     256,
+     2350,
+     1149,
+     525
+    ]
+   },
+   {
+    "title": "HEALTH AND ANOMALY THIS SESSION",
+    "rect": [
+     256,
+     2887,
+     1149,
+     298
+    ]
+   },
+   {
+    "title": "WHICH SENSOR SEES WHICH FAULT",
+    "rect": [
+     256,
+     3197,
+     1149,
+     50
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Stop",
+    "rect": [
+     1316,
+     158,
+     74,
+     29
+    ]
+   },
+   {
+    "text": "1 \u00b7 Demo Bearing ou",
+    "rect": [
+     386,
+     511,
+     148,
+     29
+    ]
+   },
+   {
+    "text": "2 \u00b7 Machine 2",
+    "rect": [
+     534,
+     511,
+     106,
+     29
+    ]
+   },
+   {
+    "text": "3 \u00b7 Machine 3",
+    "rect": [
+     640,
+     511,
+     106,
+     29
+    ]
+   },
+   {
+    "text": "4 \u00b7 Machine 4",
+    "rect": [
+     746,
+     511,
+     107,
+     29
+    ]
+   },
+   {
+    "text": "Set gear teeth",
+    "rect": [
+     1288,
+     1748,
+     91,
+     22
+    ]
+   },
+   {
+    "text": "Set motor poles",
+    "rect": [
+     1277,
+     1803,
+     102,
+     22
+    ]
+   },
+   {
+    "text": "Set blades",
+    "rect": [
+     1307,
+     1851,
+     72,
+     22
+    ]
+   },
+   {
+    "text": "Acknowledge",
+    "rect": [
+     703,
+     1947,
+     107,
+     29
+    ]
+   },
+   {
+    "text": "Learn baseline",
+    "rect": [
+     1004,
+     2077,
+     112,
+     29
+    ]
+   },
+   {
+    "text": "Clear",
+    "rect": [
+     1124,
+     2077,
+     56,
+     29
+    ]
+   },
+   {
+    "text": "Show",
+    "rect": [
+     1342,
+     3210,
+     48,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1164,
+   808
+  ]
+ }
+}

@@ -1,0 +1,3 @@
+# The golden frames are test fixtures: keep them despite the top-level "*.bin" rule
+# (regenerate with firmware/tests/comms_golden, see its README.md).
+!*.bin

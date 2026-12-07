@@ -1,0 +1,358 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "BAND RMS \u00b7 ADXL345 \u00b7 AXIS Z (MM/S RMS)",
+    "rect": [
+     256,
+     372,
+     571,
+     395
+    ]
+   },
+   {
+    "title": "VELOCITY SPECTRUM WITH THE SIX BANDS \u00b7 ADXL345 \u00b7 AXIS Z",
+    "rect": [
+     839,
+     372,
+     570,
+     395
+    ]
+   },
+   {
+    "title": "BAND TABLE",
+    "rect": [
+     256,
+     779,
+     1153,
+     348
+    ]
+   },
+   {
+    "title": "SESSION HISTORY \u00b7 ADXL345 \u00b7 AXIS Z (MM/S RMS)",
+    "rect": [
+     256,
+     1139,
+     1153,
+     333
+    ]
+   },
+   {
+    "title": "ALL MEASUREMENT SETTINGS",
+    "rect": [
+     256,
+     1484,
+     1153,
+     786
+    ]
+   },
+   {
+    "title": "ADXL345 (EXTERNAL ACCELEROMETER)",
+    "rect": [
+     271,
+     1545,
+     368,
+     438
+    ]
+   },
+   {
+    "title": "ONBOARD IMU (INTERNAL ACCELEROMETER)",
+    "rect": [
+     649,
+     1545,
+     367,
+     438
+    ]
+   },
+   {
+    "title": "SPECTRUM ANALYSIS",
+    "rect": [
+     1026,
+     1545,
+     368,
+     438
+    ]
+   },
+   {
+    "title": "SIX BANDS (EDGES IN ORDERS OF 1X)",
+    "rect": [
+     271,
+     1993,
+     368,
+     262
+    ]
+   },
+   {
+    "title": "RUNNING SPEED (1X)",
+    "rect": [
+     649,
+     1993,
+     367,
+     262
+    ]
+   },
+   {
+    "title": "RECORD (REPEATED MEASUREMENTS)",
+    "rect": [
+     1026,
+     1993,
+     368,
+     262
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Measure",
+    "rect": [
+     994,
+     70,
+     78,
+     29
+    ]
+   },
+   {
+    "text": "Stop recording",
+    "rect": [
+     1080,
+     70,
+     116,
+     29
+    ]
+   },
+   {
+    "text": "Export CSV",
+    "rect": [
+     1204,
+     70,
+     94,
+     29
+    ]
+   },
+   {
+    "text": "All settings \u2193",
+    "rect": [
+     1306,
+     70,
+     103,
+     29
+    ]
+   },
+   {
+    "text": "Use the strongest line as 1X",
+    "rect": [
+     717,
+     264,
+     193,
+     29
+    ]
+   },
+   {
+    "text": "Use the cursor as 1X",
+    "rect": [
+     922,
+     264,
+     148,
+     29
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1153,
+   2216
+  ]
+ },
+ "full": {
+  "cards": [
+   {
+    "title": "BAND RMS \u00b7 ADXL345 \u00b7 AXIS Z (MM/S RMS)",
+    "rect": [
+     0,
+     302,
+     571,
+     395
+    ]
+   },
+   {
+    "title": "VELOCITY SPECTRUM WITH THE SIX BANDS \u00b7 ADXL345 \u00b7 AXIS Z",
+    "rect": [
+     583,
+     302,
+     570,
+     395
+    ]
+   },
+   {
+    "title": "BAND TABLE",
+    "rect": [
+     0,
+     709,
+     1153,
+     348
+    ]
+   },
+   {
+    "title": "SESSION HISTORY \u00b7 ADXL345 \u00b7 AXIS Z (MM/S RMS)",
+    "rect": [
+     0,
+     1069,
+     1153,
+     333
+    ]
+   },
+   {
+    "title": "ALL MEASUREMENT SETTINGS",
+    "rect": [
+     0,
+     1414,
+     1153,
+     786
+    ]
+   },
+   {
+    "title": "ADXL345 (EXTERNAL ACCELEROMETER)",
+    "rect": [
+     15,
+     1475,
+     368,
+     438
+    ]
+   },
+   {
+    "title": "ONBOARD IMU (INTERNAL ACCELEROMETER)",
+    "rect": [
+     393,
+     1475,
+     367,
+     438
+    ]
+   },
+   {
+    "title": "SPECTRUM ANALYSIS",
+    "rect": [
+     770,
+     1475,
+     368,
+     438
+    ]
+   },
+   {
+    "title": "SIX BANDS (EDGES IN ORDERS OF 1X)",
+    "rect": [
+     15,
+     1923,
+     368,
+     262
+    ]
+   },
+   {
+    "title": "RUNNING SPEED (1X)",
+    "rect": [
+     393,
+     1923,
+     367,
+     262
+    ]
+   },
+   {
+    "title": "RECORD (REPEATED MEASUREMENTS)",
+    "rect": [
+     770,
+     1923,
+     368,
+     262
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Measure",
+    "rect": [
+     738,
+     0,
+     78,
+     29
+    ]
+   },
+   {
+    "text": "Stop recording",
+    "rect": [
+     824,
+     0,
+     116,
+     29
+    ]
+   },
+   {
+    "text": "Export CSV",
+    "rect": [
+     948,
+     0,
+     94,
+     29
+    ]
+   },
+   {
+    "text": "All settings \u2193",
+    "rect": [
+     1050,
+     0,
+     103,
+     29
+    ]
+   },
+   {
+    "text": "Use the strongest line as 1X",
+    "rect": [
+     461,
+     194,
+     193,
+     29
+    ]
+   },
+   {
+    "text": "Use the cursor as 1X",
+    "rect": [
+     666,
+     194,
+     148,
+     29
+    ]
+   }
+  ],
+  "size": [
+   1153,
+   2216
+  ]
+ }
+}

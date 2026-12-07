@@ -1,0 +1,49 @@
+Ref,Qty,Part,Value / spec,Rating,Type / dielectric,Package,Required,Notes
+U1,1,Arduino Nano 33 BLE Sense Rev2,ABX00069 (ABX00070 = with headers),3.3 V I/O,nRF52840 board,Nano,yes,Rev1 (ABX00031) also works but needs U6 instead of D1; identify with 01_I2C_Scanner (BMI270 0x68 = Rev2)
+U2,1,ADXL345 accelerometer module,Keyestudio KS0012 (5-pin: 3.3V SDA SCL GND +5V),3.3 V,I2C module,module,yes,"I2C only, address 0x53; ""3.3V"" pin to 3V3, ""+5V"" unconnected; an 8-pin GY-291 board may be used on SPI only together with the OLED (U3B): the TFT takes the SPI pins"
+U3,1,TFT display 1.44 in 128x128 colour,"ST7735S, SPI, 8-pin ""Nokia 5110"" footprint (RST CE DC DIN CLK VCC BL GND)",3.3 V,SPI module,module,yes,"Write-only, used when no OLED answers at boot; labels may read CS / A0 / SDA / SCK / LED; BL via R11 to A3 (backlight PWM); variants A-D: Display > Driver or hold the knob at power-on"
+U3B,1,OLED display 1.3 in 128x64 (alternative to U3),SH1106 (SSD1306 selectable) I2C 4-pin,3.3 V,I2C module,module,alternative,Instead of U3; address 0x3C; pin order varies (GND-VCC-SCL-SDA or VCC-GND-SCL-SDA): wire by the labels
+U4,1,Rotary encoder module,KY-040 (CLK DT SW + GND),3.3 V,module with 10k pull-ups on CLK/DT,module,yes,"""+"" to 3V3 only; SW has no pull-up (firmware uses INPUT_PULLUP)"
+U5,1,Li-ion charger module,TP4056 USB-C with DW01A + FS8205A protection,5 V in / 1 A charge,module,module,yes,Charge current set by RPROG 1.2k = 1 A; 2k gives ~580 mA (gentler for 1200 mAh); charge from a 5 V 1 A adapter
+U6,1,5 V boost converter module,fixed 5 V or MT3608 set to 5.0 V,>= 300 mA out,DC-DC module,module,Rev1 only,Rev1 boards only (MPM3610 needs >= 4.5 V on VIN): VBAT_SW -> IN+; OUT+ -> VIN; replaces D1. Set and check 5.0 V BEFORE connecting the Nano
+BT1,1,Li-ion / LiPo cell 1S,3.7 V 1200 mAh,1C discharge,Li-ion polymer,pouch + JST-PH 2.0,yes,Check the JST polarity with a meter before plugging it into the TP4056 (no reverse protection)
+S1,1,Slide switch SPDT,e.g. SS12D00G3,>= 0.5 A / 12 V,slide (SPDT used as on/off),THT 2.54 mm,yes,"High-side power switch: OUT+ -> COM (middle pin), one outer throw -> VBAT_SW, other throw unused"
+D1,1,Schottky diode,1N5817 (or SS14),20 V / 1 A (SS14: 40 V / 1 A),Schottky,DO-41 (SS14: SMA),yes,"MANDATORY: anode VBAT_SW, cathode (stripe) to VIN. Blocks the Nano's USB from charging the cell"
+D2,1,Schottky diode,1N5817 (or SS14),20 V / 1 A,Schottky,DO-41,optional,Run from the charger: anode TP4056 IN+ (5 V) -> cathode VIN
+D3,1,Schottky diode,BAT85 / BAT54 / 1N5817,30 V / 200 mA,Schottky small signal,DO-35 / SOT-23,optional,Charge status: cathode at TP4056 CHRG (IC pin 7) -> anode to D6
+D4,1,Schottky diode,BAT85 / BAT54 / 1N5817,30 V / 200 mA,Schottky small signal,DO-35 / SOT-23,optional,Charge status: cathode at TP4056 STDBY (IC pin 6) -> anode to D7
+MK1,1,Microphone sound sensor module,KY-037 type (4 pins: AO G + DO; electret capsule + LM393 comparator),3.3 V (sold as 5 V),module,module,yes,"Input = Direct (default): ""+"" -> R1 -> 3V3 (C1 at the module), ""G"" -> GND, ""AO"" -> R3 -> A0 (C3 to GND at A0), ""DO"" not connected; four bare wires work but are far noisier. With the optional mic circuit: ""+"" -> MICVCC, ""AO"" -> TIP. 3.3 V, never 5 V; on short leads, not on the case; trimmer: AO DC about 1-1.5 V with the DO LED fully off"
+BZ1,1,Passive piezo buzzer,12 mm piezo transducer (no built-in oscillator),3-5 V,piezo (capacitive),THT,optional,"D5 via R10 to BZ1 + ; BZ1 - to GND; enable Alarms > Buzzer. A magnetic 16 Ohm ""passive buzzer"" stays within the pin limit with R10 but is quiet (use a transistor for it)"
+R1,1,Resistor,100 Ohm,0.25 W 1 %,metal film,THT,recommended,"Direct: 3V3 -> R1 -> module ""+"" (noise filter with C1). Mic circuit: 3V3 -> MICVCC = module ""+"". The module draws a few mA, so not 1 kOhm"
+R3,1,Resistor,1 kOhm,0.25 W 1 %,metal film,THT,recommended,"Direct: module ""AO"" -> R3 -> A0 (anti-alias filter with C3). Mic circuit: C2 -> A0 (protects A0 from connect steps)"
+R4,1,Resistor,100 kOhm,0.25 W 1 %,metal film,THT,optional,Mic circuit (Input = Circuit): A0 -> MID (DC bias of the signal input)
+R5,1,Resistor,47 kOhm,0.25 W 1 %,metal film,THT,optional,Mic circuit (Input = Circuit): 3V3 -> MID (mid-rail divider)
+R6,1,Resistor,47 kOhm,0.25 W 1 %,metal film,THT,optional,Mic circuit (Input = Circuit): MID -> GND (mid-rail divider)
+R7,1,Resistor,100 kOhm,0.25 W 1 %,metal film,THT,optional,Mic circuit (Input = Circuit): TIP (module AO) -> A2 (module sense)
+R8,1,Resistor,100 kOhm,0.25 W 1 %,metal film,THT,yes,VBAT_SW -> A6 (battery divider top)
+R9,1,Resistor,100 kOhm,0.25 W 1 %,metal film,THT,yes,A6 -> GND (battery divider bottom)
+R10,1,Resistor,330 Ohm,0.25 W 5 %,metal film,THT,optional,"D5 -> buzzer: limits the pin current to < 10 mA (Nano limit 15 mA per pin), even with a 16 Ohm magnetic buzzer"
+R11,1,Resistor,100 Ohm,0.25 W 5 %,metal film,THT,yes,A3 -> TFT BL: limits the pin current if the module's BL pin feeds the LED directly (most modules switch it with a transistor); see docs/bring-up.md step 4
+C1,1,Capacitor,10 uF,>= 10 V (105 C),aluminium electrolytic or tantalum - NOT X5R/X7R,THT radial,recommended,"Direct: across module ""+"" and ""G"", soldered at the module, + to ""+"". Mic circuit: MICVCC -> GND, + to MICVCC"
+C2,1,Capacitor,1 uF,>= 50 V,FILM (PET / MKT / PPS),THT box 5 mm,optional,Mic circuit (Input = Circuit): TIP -> X (audio coupling); must be film
+C3,1,Capacitor,1 nF,50 V,C0G / NP0 ceramic (or film),THT 2.54 mm,recommended,"Direct: A0 -> GND at the A0 pin (anti-alias pole with R3 and the bias resistor of the module, about 15-50 kHz). Mic circuit: A0 -> MID (~14 kHz with R3 and a 10 kOhm bias resistor)"
+C4,1,Capacitor,10 uF,>= 10 V (105 C),aluminium electrolytic or tantalum - NOT X5R/X7R,THT radial,optional,Mic circuit (Input = Circuit): MID -> GND; + to MID
+C5,1,Capacitor,100 nF,50 V,ceramic (X7R is fine: DC only),THT 2.54 mm,optional,Mic circuit (Input = Circuit): A2 -> GND (module sense filter)
+C6,1,Capacitor,100 nF,50 V,ceramic (X7R is fine: DC only),THT 2.54 mm,yes,A6 -> GND (battery sense filter)
+HW1,1,Hex nut,M5 (DIN 934 8 mm AF) or to suit the machine stud,-,steel,-,yes,Captive measuring nut in the case floor pocket (8.3 mm AF x 6 mm); bond with epoxy
+HW2,5,Heat-set insert,M3 (for a 4.5 mm hole),-,brass,-,optional,"4 corner posts (the cover screws onto them) + 1 central boss (KS0012 mounting)"
+HW3,1,Screw,M3 x 6 (+ washer),-,steel,-,optional,KS0012 to the central boss insert
+HW4,1,Two-part epoxy,5-minute or slower,-,adhesive,-,yes,Nut in the pocket; KS0012 bonded flat to the boss (no foam tape or hot glue)
+HW5,1,Enclosure,Case V4.STL + Cover V5.STL printed in PETG (or ABS/ASA),-,3D print,-,yes,"Case with a screw-on cover; the cover has a 35 x 33 mm display window (check it against your module). 3+ perimeters, 30-40 % infill; see hardware/enclosure/README.md"
+HW6,4,Screw,M3 x 8-12,-,steel,-,optional,Cover (5 mm thick) to the corner-post inserts (HW2)
+HW7,4,Screw + nut,M2 x 6-8 (check the holes of your display module),-,steel or nylon,-,optional,Display module behind the window in the cover
+W1,1,Solderless breadboard,830 tie points,-,-,-,yes,For the bring-up before assembly
+W2,1,Jumper wire set,male-male and male-female (about 40 + 10),-,-,-,yes,Breadboard wiring; use the colours of the wiring diagram where you can
+W3,8,Hook-up wire,26 AWG (0.14 mm2) silicone; red black orange green light-green yellow purple brown,-,stranded,1 m each,yes,Final wiring inside the case (flexible: survives vibration)
+W4,1,4-core flexible cable,26-28 AWG,-,stranded,~15 cm,yes,Nano <-> KS0012 (3V3 SDA SCL GND); strain-relieve it
+W5,1,Heat-shrink tubing assortment,1.5 / 2.5 / 3.2 mm 2:1,-,polyolefin,-,yes,Insulate every soldered joint; cover D1 and the divider
+W6,2,Male pin header strip,1 x 40 2.54 mm,-,-,THT,yes,For modules that ship without headers
+W7,2,Female header,1 x 15 2.54 mm,-,-,THT,yes,Socket for the Nano on the perfboard (keeps it replaceable)
+W8,1,Perfboard / stripboard,50 x 70 mm 2.54 mm grid,-,FR4,-,yes,Power distribution (and the optional mic circuit) in the final build
+W9,1,JST-PH 2.0 pigtail,2-pin,-,-,-,optional,If the cell connector must be extended to the TP4056
+W10,1,Foam pad / Kapton tape,-,-,-,-,yes,Hold and insulate the cell; insulate the module undersides

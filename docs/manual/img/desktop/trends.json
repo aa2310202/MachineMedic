@@ -1,0 +1,340 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "",
+    "rect": [
+     256,
+     114,
+     1149,
+     84
+    ]
+   },
+   {
+    "title": "Velocity RMS (mm/s)",
+    "rect": [
+     256,
+     210,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Acceleration RMS (g)",
+    "rect": [
+     837,
+     210,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Kurtosis",
+    "rect": [
+     256,
+     441,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Crest factor",
+    "rect": [
+     837,
+     441,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "1X amplitude (mm/s)",
+    "rect": [
+     256,
+     672,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "2X amplitude (mm/s)",
+    "rect": [
+     837,
+     672,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Running speed (RPM)",
+    "rect": [
+     256,
+     903,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Sound level (dB(A))",
+    "rect": [
+     837,
+     903,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Temperature (\u00b0C)",
+    "rect": [
+     256,
+     1134,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Health (%)",
+    "rect": [
+     837,
+     1134,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Anomaly score",
+    "rect": [
+     256,
+     1365,
+     1149,
+     219
+    ]
+   },
+   {
+    "title": "RECENT ALARM RECORDS",
+    "rect": [
+     256,
+     1596,
+     1149,
+     70
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Device log",
+    "rect": [
+     271,
+     127,
+     88,
+     29
+    ]
+   },
+   {
+    "text": "This session",
+    "rect": [
+     359,
+     127,
+     98,
+     29
+    ]
+   },
+   {
+    "text": "Export CSV",
+    "rect": [
+     1296,
+     127,
+     94,
+     29
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1153,
+   1612
+  ]
+ },
+ "full": {
+  "cards": [
+   {
+    "title": "",
+    "rect": [
+     0,
+     44,
+     1149,
+     84
+    ]
+   },
+   {
+    "title": "Velocity RMS (mm/s)",
+    "rect": [
+     0,
+     140,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Acceleration RMS (g)",
+    "rect": [
+     581,
+     140,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Kurtosis",
+    "rect": [
+     0,
+     371,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Crest factor",
+    "rect": [
+     581,
+     371,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "1X amplitude (mm/s)",
+    "rect": [
+     0,
+     602,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "2X amplitude (mm/s)",
+    "rect": [
+     581,
+     602,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Running speed (RPM)",
+    "rect": [
+     0,
+     833,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Sound level (dB(A))",
+    "rect": [
+     581,
+     833,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Temperature (\u00b0C)",
+    "rect": [
+     0,
+     1064,
+     569,
+     219
+    ]
+   },
+   {
+    "title": "Health (%)",
+    "rect": [
+     581,
+     1064,
+     568,
+     219
+    ]
+   },
+   {
+    "title": "Anomaly score",
+    "rect": [
+     0,
+     1295,
+     1149,
+     219
+    ]
+   },
+   {
+    "title": "RECENT ALARM RECORDS",
+    "rect": [
+     0,
+     1526,
+     1149,
+     70
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Device log",
+    "rect": [
+     15,
+     57,
+     88,
+     29
+    ]
+   },
+   {
+    "text": "This session",
+    "rect": [
+     103,
+     57,
+     98,
+     29
+    ]
+   },
+   {
+    "text": "Export CSV",
+    "rect": [
+     1040,
+     57,
+     94,
+     29
+    ]
+   }
+  ],
+  "size": [
+   1153,
+   1612
+  ]
+ }
+}

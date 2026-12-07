@@ -1,0 +1,62 @@
+# --- Arduino / PlatformIO build output ---
+build/
+firmware/**/build/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.hex
+*.bin
+# ...but the golden protocol frames ARE test data (the tools and desktop tests decode them)
+!firmware/tests/comms_golden/frames/*.bin
+*.map
+*.o
+*.obj
+*.a
+
+# --- host unit tests ---
+firmware/tests/out/
+firmware/tests/*.exe
+firmware/tests/*.ilk
+firmware/tests/*.pdb
+
+# --- desktop app (PyInstaller output; the build venv lives in %LOCALAPPDATA%\MachineMedic-build) ---
+desktop/dist/
+desktop/build/
+*.spec.bak
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- Node / tooling ---
+node_modules/
+npm-debug.log*
+
+# --- editors / OS ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- CAD temporary files (SolidWorks) ---
+~$*.SLDPRT
+~$*.SLDASM
+*.SLDPRT.bak
+
+# --- local recordings / exports ---
+recordings/
+*.csv.tmp
+
+# --- the manual: build intermediates (the PDF, the figures and the pictures are kept) ---
+docs/manual/manual.html
+docs/manual/_*.html
+docs/manual/_*.pdf
+docs/manual/img/_gen/
+docs/manual/fig/_sheet.html

@@ -1,0 +1,204 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "STATUS",
+    "rect": [
+     256,
+     114,
+     1149,
+     195
+    ]
+   },
+   {
+    "title": "SETUP",
+    "rect": [
+     256,
+     321,
+     1149,
+     667
+    ]
+   },
+   {
+    "title": "",
+    "rect": [
+     256,
+     1037,
+     1149,
+     96
+    ]
+   },
+   {
+    "title": "ALARMS",
+    "rect": [
+     256,
+     1145,
+     569,
+     429
+    ]
+   },
+   {
+    "title": "HEALTHY BASELINE",
+    "rect": [
+     837,
+     1145,
+     568,
+     429
+    ]
+   },
+   {
+    "title": "THRESHOLDS \u00b7 PROFILE 1",
+    "rect": [
+     256,
+     1586,
+     1149,
+     525
+    ]
+   },
+   {
+    "title": "HEALTH AND ANOMALY THIS SESSION",
+    "rect": [
+     256,
+     2123,
+     1149,
+     298
+    ]
+   },
+   {
+    "title": "WHICH SENSOR SEES WHICH FAULT",
+    "rect": [
+     256,
+     2433,
+     1149,
+     50
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Start \u00b7 Auto",
+    "rect": [
+     1274,
+     158,
+     116,
+     29
+    ]
+   },
+   {
+    "text": "1 \u00b7 Demo Bearing ou",
+    "rect": [
+     386,
+     511,
+     148,
+     29
+    ]
+   },
+   {
+    "text": "2 \u00b7 Machine 2",
+    "rect": [
+     534,
+     511,
+     106,
+     29
+    ]
+   },
+   {
+    "text": "3 \u00b7 Machine 3",
+    "rect": [
+     640,
+     511,
+     106,
+     29
+    ]
+   },
+   {
+    "text": "4 \u00b7 Machine 4",
+    "rect": [
+     746,
+     511,
+     107,
+     29
+    ]
+   },
+   {
+    "text": "Enter machine details",
+    "rect": [
+     284,
+     686,
+     156,
+     29
+    ]
+   },
+   {
+    "text": "Acknowledge",
+    "rect": [
+     703,
+     1183,
+     107,
+     29
+    ]
+   },
+   {
+    "text": "Learn baseline",
+    "rect": [
+     1004,
+     1313,
+     112,
+     29
+    ]
+   },
+   {
+    "text": "Clear",
+    "rect": [
+     1124,
+     1313,
+     56,
+     29
+    ]
+   },
+   {
+    "text": "Show",
+    "rect": [
+     1342,
+     2446,
+     48,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1164,
+   808
+  ]
+ }
+}

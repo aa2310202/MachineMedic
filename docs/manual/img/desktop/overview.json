@@ -1,0 +1,502 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "OVERALL VELOCITY \u00b7 ISO REFERENCE",
+    "rect": [
+     256,
+     165,
+     323,
+     336
+    ]
+   },
+   {
+    "title": "SIX BANDS \u00b7 ADXL345 Z (PRIMARY)",
+    "rect": [
+     591,
+     165,
+     403,
+     336
+    ]
+   },
+   {
+    "title": "LARGEST PEAKS \u00b7 ADXL345 Z VELOCITY",
+    "rect": [
+     1006,
+     165,
+     403,
+     336
+    ]
+   },
+   {
+    "title": "ACCELERATION RMS",
+    "rect": [
+     256,
+     513,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "ACCELERATION PEAK",
+    "rect": [
+     489,
+     513,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "CREST FACTOR",
+    "rect": [
+     722,
+     513,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "KURTOSIS",
+    "rect": [
+     955,
+     513,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "RUNNING SPEED",
+    "rect": [
+     1188,
+     513,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "SOUND LEVEL",
+    "rect": [
+     256,
+     623,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "ENVIRONMENT",
+    "rect": [
+     489,
+     623,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "BATTERY",
+    "rect": [
+     722,
+     623,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "HF ACCELERATION",
+    "rect": [
+     955,
+     623,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "DISPLACEMENT P-P",
+    "rect": [
+     1188,
+     623,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "MEASUREMENT PARAMETERS IN USE",
+    "rect": [
+     256,
+     748,
+     761,
+     324
+    ]
+   },
+   {
+    "title": "SENSORS",
+    "rect": [
+     1029,
+     748,
+     380,
+     324
+    ]
+   },
+   {
+    "title": "VELOCITY SPECTRUM (ADXL345, AXIS Z)",
+    "rect": [
+     256,
+     1084,
+     761,
+     328
+    ]
+   },
+   {
+    "title": "SESSION: OVERALL VELOCITY",
+    "rect": [
+     1029,
+     1084,
+     380,
+     328
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Measure once",
+    "rect": [
+     944,
+     70,
+     111,
+     29
+    ]
+   },
+   {
+    "text": "Stop recording",
+    "rect": [
+     1063,
+     70,
+     116,
+     29
+    ]
+   },
+   {
+    "text": "Hold",
+    "rect": [
+     1187,
+     70,
+     55,
+     29
+    ]
+   },
+   {
+    "text": "Measurement setup\u2026",
+    "rect": [
+     1250,
+     70,
+     159,
+     29
+    ]
+   },
+   {
+    "text": "Start\u2026",
+    "rect": [
+     1347,
+     123,
+     53,
+     22
+    ]
+   },
+   {
+    "text": "Six Bands \u203a",
+    "rect": [
+     887,
+     178,
+     92,
+     29
+    ]
+   },
+   {
+    "text": "Vibration \u203a",
+    "rect": [
+     1305,
+     178,
+     89,
+     29
+    ]
+   },
+   {
+    "text": "Measurement setup\u2026",
+    "rect": [
+     869,
+     761,
+     133,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1153,
+   1358
+  ]
+ },
+ "full": {
+  "cards": [
+   {
+    "title": "OVERALL VELOCITY \u00b7 ISO REFERENCE",
+    "rect": [
+     0,
+     95,
+     323,
+     336
+    ]
+   },
+   {
+    "title": "SIX BANDS \u00b7 ADXL345 Z (PRIMARY)",
+    "rect": [
+     335,
+     95,
+     403,
+     336
+    ]
+   },
+   {
+    "title": "LARGEST PEAKS \u00b7 ADXL345 Z VELOCITY",
+    "rect": [
+     750,
+     95,
+     403,
+     336
+    ]
+   },
+   {
+    "title": "ACCELERATION RMS",
+    "rect": [
+     0,
+     443,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "ACCELERATION PEAK",
+    "rect": [
+     233,
+     443,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "CREST FACTOR",
+    "rect": [
+     466,
+     443,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "KURTOSIS",
+    "rect": [
+     699,
+     443,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "RUNNING SPEED",
+    "rect": [
+     932,
+     443,
+     221,
+     98
+    ]
+   },
+   {
+    "title": "SOUND LEVEL",
+    "rect": [
+     0,
+     553,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "ENVIRONMENT",
+    "rect": [
+     233,
+     553,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "BATTERY",
+    "rect": [
+     466,
+     553,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "HF ACCELERATION",
+    "rect": [
+     699,
+     553,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "DISPLACEMENT P-P",
+    "rect": [
+     932,
+     553,
+     221,
+     113
+    ]
+   },
+   {
+    "title": "MEASUREMENT PARAMETERS IN USE",
+    "rect": [
+     0,
+     678,
+     761,
+     324
+    ]
+   },
+   {
+    "title": "SENSORS",
+    "rect": [
+     773,
+     678,
+     380,
+     324
+    ]
+   },
+   {
+    "title": "VELOCITY SPECTRUM (ADXL345, AXIS Z)",
+    "rect": [
+     0,
+     1014,
+     761,
+     328
+    ]
+   },
+   {
+    "title": "SESSION: OVERALL VELOCITY",
+    "rect": [
+     773,
+     1014,
+     380,
+     328
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Measure once",
+    "rect": [
+     688,
+     0,
+     111,
+     29
+    ]
+   },
+   {
+    "text": "Stop recording",
+    "rect": [
+     807,
+     0,
+     116,
+     29
+    ]
+   },
+   {
+    "text": "Hold",
+    "rect": [
+     931,
+     0,
+     55,
+     29
+    ]
+   },
+   {
+    "text": "Measurement setup\u2026",
+    "rect": [
+     994,
+     0,
+     159,
+     29
+    ]
+   },
+   {
+    "text": "Start\u2026",
+    "rect": [
+     1091,
+     53,
+     53,
+     22
+    ]
+   },
+   {
+    "text": "Six Bands \u203a",
+    "rect": [
+     631,
+     108,
+     92,
+     29
+    ]
+   },
+   {
+    "text": "Vibration \u203a",
+    "rect": [
+     1049,
+     108,
+     89,
+     29
+    ]
+   },
+   {
+    "text": "Measurement setup\u2026",
+    "rect": [
+     613,
+     691,
+     133,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1153,
+   1358
+  ]
+ }
+}

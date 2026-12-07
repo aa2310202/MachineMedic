@@ -1,0 +1,5 @@
+# MachineMedic command line tools (Python 3.10+)
+# USB serial
+pyserial==3.5
+# Bluetooth LE. bleak 3.1 needs Windows 11; on Windows 10 use: pip install "bleak==3.0.2"
+bleak>=3.0.2

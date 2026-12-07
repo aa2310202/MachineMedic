@@ -1,0 +1,784 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="456.96pt" height="235.59pt" viewBox="-1.50 -1.50 456.96 235.59" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T16:04:06.288189</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 232.589531 
+L 453.963422 232.589531 
+L 453.963422 0 
+L 0 0 
+L 0 232.589531 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 78.635844 204.63 
+L 443.190844 204.63 
+L 443.190844 6.48 
+L 78.635844 6.48 
+L 78.635844 204.63 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mcb31cbb87e" d="M 0 0 
+L 0 -3 
+" style="stroke: #14181d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="78.635844" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="78.635844" y="213.2175" transform="rotate(-0 78.635844 213.2175)">0.28</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="112.686767" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="112.686767" y="213.2175" transform="rotate(-0 112.686767 213.2175)">0.45</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="145.414245" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="145.414245" y="213.2175" transform="rotate(-0 145.414245 213.2175)">0.71</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="178.127485" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="178.127485" y="213.2175" transform="rotate(-0 178.127485 213.2175)">1.12</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="212.178408" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="212.178408" y="213.2175" transform="rotate(-0 212.178408 213.2175)">1.8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="243.887882" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="243.887882" y="213.2175" transform="rotate(-0 243.887882 213.2175)">2.8</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="277.938805" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="277.938805" y="213.2175" transform="rotate(-0 277.938805 213.2175)">4.5</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="310.666283" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="310.666283" y="213.2175" transform="rotate(-0 310.666283 213.2175)">7.1</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="343.379523" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="343.379523" y="213.2175" transform="rotate(-0 343.379523 213.2175)">11.2</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="377.430446" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="377.430446" y="213.2175" transform="rotate(-0 377.430446 213.2175)">18</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="409.139921" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="409.139921" y="213.2175" transform="rotate(-0 409.139921 213.2175)">28</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mcb31cbb87e" x="443.190844" y="204.63" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="443.190844" y="213.2175" transform="rotate(-0 443.190844 213.2175)">45</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="260.913344" y="224.353281" transform="rotate(-0 260.913344 224.353281)">overall vibration velocity (mm/s RMS, 10 to 1,000 Hz)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="37.182462" transform="rotate(-0 75.135844 37.182462)">ISO I  &lt;15 kW</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="57.197614" transform="rotate(-0 75.135844 57.197614)">ISO II  15–75 kW</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="77.21825" transform="rotate(-0 75.135844 77.21825)">ISO III  large, rigid</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="97.257776" transform="rotate(-0 75.135844 97.257776)">ISO IV  large, soft</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="text_18">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="137.263704" transform="rotate(-0 75.135844 137.263704)">G2 rigid</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18"/>
+     <g id="text_19">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="157.273371" transform="rotate(-0 75.135844 157.273371)">G2 flexible</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+     <g id="text_20">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="177.294007" transform="rotate(-0 75.135844 177.294007)">G1 rigid</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20"/>
+     <g id="text_21">
+      <text style="font-size: 7.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="75.135844" y="197.303674" transform="rotate(-0 75.135844 197.303674)">G1 flexible</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 78.635844 41.106212 
+L 145.414245 41.106212 
+L 145.414245 27.896212 
+L 78.635844 27.896212 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 145.414245 41.106212 
+L 212.178408 41.106212 
+L 212.178408 27.896212 
+L 145.414245 27.896212 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 212.178408 41.106212 
+L 277.938805 41.106212 
+L 277.938805 27.896212 
+L 212.178408 27.896212 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 277.938805 41.106212 
+L 443.190844 41.106212 
+L 443.190844 27.896212 
+L 277.938805 27.896212 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 78.635844 61.121364 
+L 178.127485 61.121364 
+L 178.127485 47.911364 
+L 78.635844 47.911364 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 178.127485 61.121364 
+L 243.887882 61.121364 
+L 243.887882 47.911364 
+L 178.127485 47.911364 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 243.887882 61.121364 
+L 310.666283 61.121364 
+L 310.666283 47.911364 
+L 243.887882 47.911364 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 310.666283 61.121364 
+L 443.190844 61.121364 
+L 443.190844 47.911364 
+L 310.666283 47.911364 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 78.635844 81.136515 
+L 212.178408 81.136515 
+L 212.178408 67.926515 
+L 78.635844 67.926515 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 212.178408 81.136515 
+L 277.938805 81.136515 
+L 277.938805 67.926515 
+L 212.178408 67.926515 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 277.938805 81.136515 
+L 343.379523 81.136515 
+L 343.379523 67.926515 
+L 277.938805 67.926515 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 343.379523 81.136515 
+L 443.190844 81.136515 
+L 443.190844 67.926515 
+L 343.379523 67.926515 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 78.635844 101.151667 
+L 243.887882 101.151667 
+L 243.887882 87.941667 
+L 78.635844 87.941667 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 243.887882 101.151667 
+L 310.666283 101.151667 
+L 310.666283 87.941667 
+L 243.887882 87.941667 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 310.666283 101.151667 
+L 377.430446 101.151667 
+L 377.430446 87.941667 
+L 310.666283 87.941667 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 377.430446 101.151667 
+L 443.190844 101.151667 
+L 443.190844 87.941667 
+L 377.430446 87.941667 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 78.635844 141.18197 
+L 194.142062 141.18197 
+L 194.142062 127.97197 
+L 78.635844 127.97197 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 194.142062 141.18197 
+L 243.887882 141.18197 
+L 243.887882 127.97197 
+L 194.142062 127.97197 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 243.887882 141.18197 
+L 277.938805 141.18197 
+L 277.938805 127.97197 
+L 243.887882 127.97197 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 277.938805 141.18197 
+L 443.190844 141.18197 
+L 443.190844 127.97197 
+L 277.938805 127.97197 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 78.635844 161.197121 
+L 229.770368 161.197121 
+L 229.770368 147.987121 
+L 78.635844 147.987121 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 229.770368 161.197121 
+L 277.938805 161.197121 
+L 277.938805 147.987121 
+L 229.770368 147.987121 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 277.938805 161.197121 
+L 310.666283 161.197121 
+L 310.666283 147.987121 
+L 277.938805 147.987121 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 310.666283 161.197121 
+L 443.190844 161.197121 
+L 443.190844 147.987121 
+L 310.666283 147.987121 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 78.635844 181.212273 
+L 229.770368 181.212273 
+L 229.770368 168.002273 
+L 78.635844 168.002273 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 229.770368 181.212273 
+L 277.938805 181.212273 
+L 277.938805 168.002273 
+L 229.770368 168.002273 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 277.938805 181.212273 
+L 310.666283 181.212273 
+L 310.666283 168.002273 
+L 277.938805 168.002273 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 310.666283 181.212273 
+L 443.190844 181.212273 
+L 443.190844 168.002273 
+L 310.666283 168.002273 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 78.635844 201.227424 
+L 259.902459 201.227424 
+L 259.902459 188.017424 
+L 78.635844 188.017424 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #3f8f4f"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 259.902459 201.227424 
+L 310.666283 201.227424 
+L 310.666283 188.017424 
+L 259.902459 188.017424 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #8aa53a"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 310.666283 201.227424 
+L 342.08637 201.227424 
+L 342.08637 188.017424 
+L 310.666283 188.017424 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #d07a26"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 342.08637 201.227424 
+L 443.190844 201.227424 
+L 443.190844 188.017424 
+L 342.08637 188.017424 
+z
+" clip-path="url(#p44428e9efb)" style="fill: #b93a32"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 145.414245 41.106212 
+L 145.414245 27.896212 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 212.178408 41.106212 
+L 212.178408 27.896212 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 277.938805 41.106212 
+L 277.938805 27.896212 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 178.127485 61.121364 
+L 178.127485 47.911364 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 243.887882 61.121364 
+L 243.887882 47.911364 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 310.666283 61.121364 
+L 310.666283 47.911364 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 212.178408 81.136515 
+L 212.178408 67.926515 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 277.938805 81.136515 
+L 277.938805 67.926515 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 343.379523 81.136515 
+L 343.379523 67.926515 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 243.887882 101.151667 
+L 243.887882 87.941667 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 310.666283 101.151667 
+L 310.666283 87.941667 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 377.430446 101.151667 
+L 377.430446 87.941667 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 194.142062 141.18197 
+L 194.142062 127.97197 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 243.887882 141.18197 
+L 243.887882 127.97197 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 277.938805 141.18197 
+L 277.938805 127.97197 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 229.770368 161.197121 
+L 229.770368 147.987121 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 277.938805 161.197121 
+L 277.938805 147.987121 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 310.666283 161.197121 
+L 310.666283 147.987121 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 229.770368 181.212273 
+L 229.770368 168.002273 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 277.938805 181.212273 
+L 277.938805 168.002273 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 310.666283 181.212273 
+L 310.666283 168.002273 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 259.902459 201.227424 
+L 259.902459 188.017424 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 310.666283 201.227424 
+L 310.666283 188.017424 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 342.08637 201.227424 
+L 342.08637 188.017424 
+" clip-path="url(#p44428e9efb)" style="fill: none; stroke: #ffffff; stroke-width: 1.6"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 78.635844 204.63 
+L 443.190844 204.63 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="112.025044" y="36.373087" transform="rotate(-0 112.025044 36.373087)">A</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="178.796326" y="36.373087" transform="rotate(-0 178.796326 36.373087)">B</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="245.058607" y="36.373087" transform="rotate(-0 245.058607 36.373087)">C</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="360.564825" y="36.373087" transform="rotate(-0 360.564825 36.373087)">D</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="145.414245" y="25.890758" transform="rotate(-0 145.414245 25.890758)">0.71</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="212.178408" y="25.890758" transform="rotate(-0 212.178408 25.890758)">1.8</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="277.938805" y="25.890758" transform="rotate(-0 277.938805 25.890758)">4.5</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="128.381664" y="56.388239" transform="rotate(-0 128.381664 56.388239)">A</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="211.007683" y="56.388239" transform="rotate(-0 211.007683 56.388239)">B</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="277.277083" y="56.388239" transform="rotate(-0 277.277083 56.388239)">C</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="376.928564" y="56.388239" transform="rotate(-0 376.928564 56.388239)">D</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="178.127485" y="45.905909" transform="rotate(-0 178.127485 45.905909)">1.12</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="243.887882" y="45.905909" transform="rotate(-0 243.887882 45.905909)">2.8</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="310.666283" y="45.905909" transform="rotate(-0 310.666283 45.905909)">7.1</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="145.407126" y="76.40339" transform="rotate(-0 145.407126 76.40339)">A</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="245.058607" y="76.40339" transform="rotate(-0 245.058607 76.40339)">B</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="310.659164" y="76.40339" transform="rotate(-0 310.659164 76.40339)">C</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="393.285183" y="76.40339" transform="rotate(-0 393.285183 76.40339)">D</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="212.178408" y="65.921061" transform="rotate(-0 212.178408 65.921061)">1.8</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="277.938805" y="65.921061" transform="rotate(-0 277.938805 65.921061)">4.5</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="343.379523" y="65.921061" transform="rotate(-0 343.379523 65.921061)">11.2</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="161.261863" y="96.418542" transform="rotate(-0 161.261863 96.418542)">A</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="277.277083" y="96.418542" transform="rotate(-0 277.277083 96.418542)">B</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="344.048365" y="96.418542" transform="rotate(-0 344.048365 96.418542)">C</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="410.310645" y="96.418542" transform="rotate(-0 410.310645 96.418542)">D</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="243.887882" y="85.936212" transform="rotate(-0 243.887882 85.936212)">2.8</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="310.666283" y="85.936212" transform="rotate(-0 310.666283 85.936212)">7.1</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="377.430446" y="85.936212" transform="rotate(-0 377.430446 85.936212)">18</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="136.388953" y="136.448845" transform="rotate(-0 136.388953 136.448845)">A</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="219.014972" y="136.448845" transform="rotate(-0 219.014972 136.448845)">B</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="260.913344" y="136.448845" transform="rotate(-0 260.913344 136.448845)">C</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="360.564825" y="136.448845" transform="rotate(-0 360.564825 136.448845)">D</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="194.142062" y="125.966515" transform="rotate(-0 194.142062 125.966515)">1.4</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="243.887882" y="125.966515" transform="rotate(-0 243.887882 125.966515)">2.8</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="277.938805" y="125.966515" transform="rotate(-0 277.938805 125.966515)">4.5</text>
+   </g>
+   <g id="text_57">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="154.203106" y="156.463996" transform="rotate(-0 154.203106 156.463996)">A</text>
+   </g>
+   <g id="text_58">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="253.854587" y="156.463996" transform="rotate(-0 253.854587 156.463996)">B</text>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="294.302544" y="156.463996" transform="rotate(-0 294.302544 156.463996)">C</text>
+   </g>
+   <g id="text_60">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="376.928564" y="156.463996" transform="rotate(-0 376.928564 156.463996)">D</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="229.770368" y="145.981667" transform="rotate(-0 229.770368 145.981667)">2.3</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="277.938805" y="145.981667" transform="rotate(-0 277.938805 145.981667)">4.5</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="310.666283" y="145.981667" transform="rotate(-0 310.666283 145.981667)">7.1</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="154.203106" y="176.479148" transform="rotate(-0 154.203106 176.479148)">A</text>
+   </g>
+   <g id="text_65">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="253.854587" y="176.479148" transform="rotate(-0 253.854587 176.479148)">B</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="294.302544" y="176.479148" transform="rotate(-0 294.302544 176.479148)">C</text>
+   </g>
+   <g id="text_67">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="376.928564" y="176.479148" transform="rotate(-0 376.928564 176.479148)">D</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="229.770368" y="165.996818" transform="rotate(-0 229.770368 165.996818)">2.3</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="277.938805" y="165.996818" transform="rotate(-0 277.938805 165.996818)">4.5</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="310.666283" y="165.996818" transform="rotate(-0 310.666283 165.996818)">7.1</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="169.269152" y="196.494299" transform="rotate(-0 169.269152 196.494299)">A</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="285.284371" y="196.494299" transform="rotate(-0 285.284371 196.494299)">B</text>
+   </g>
+   <g id="text_73">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="326.376327" y="196.494299" transform="rotate(-0 326.376327 196.494299)">C</text>
+   </g>
+   <g id="text_74">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="392.638607" y="196.494299" transform="rotate(-0 392.638607 196.494299)">D</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="259.902459" y="186.01197" transform="rotate(-0 259.902459 186.01197)">3.5</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="310.666283" y="186.01197" transform="rotate(-0 310.666283 186.01197)">7.1</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #454b54" x="342.08637" y="186.01197" transform="rotate(-0 342.08637 186.01197)">11</text>
+   </g>
+   <g id="text_78">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="78.635844" y="16.42035" transform="rotate(-0 78.635844 16.42035)">ISO 10816-1 machine classes (ISO 2372 values)</text>
+   </g>
+   <g id="text_79">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="78.635844" y="116.496108" transform="rotate(-0 78.635844 116.496108)">ISO 10816-3 machine groups: 2 = 15 to 300 kW, 1 = 300 kW to 50 MW</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p44428e9efb">
+   <rect x="78.635844" y="6.48" width="364.555" height="198.15"/>
+  </clipPath>
+ </defs>
+</svg>

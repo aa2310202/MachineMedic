@@ -1,0 +1,9 @@
+# MachineMedic Desktop - runtime dependencies (Python 3.10+; the release build uses 3.13)
+PySide6-Essentials==6.10.2
+pyqtgraph==0.14.0
+numpy==2.3.3
+qasync==0.28.0
+# USB serial
+pyserial==3.5
+# Bluetooth LE (bleak 3.1 needs Windows 11; 3.0.2 also runs on Windows 10)
+bleak==3.0.2

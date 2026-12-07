@@ -1,0 +1,186 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "MACHINE PROFILE",
+    "rect": [
+     256,
+     114,
+     1149,
+     125
+    ]
+   },
+   {
+    "title": "PROFILE SETTINGS",
+    "rect": [
+     256,
+     251,
+     569,
+     2040
+    ]
+   },
+   {
+    "title": "BEARING & DEFECT FREQUENCIES",
+    "rect": [
+     837,
+     251,
+     568,
+     515
+    ]
+   },
+   {
+    "title": "",
+    "rect": [
+     852,
+     389,
+     538,
+     93
+    ]
+   },
+   {
+    "title": "FORCING FREQUENCIES",
+    "rect": [
+     837,
+     778,
+     568,
+     508
+    ]
+   },
+   {
+    "title": "ISO SEVERITY HELPER",
+    "rect": [
+     256,
+     2303,
+     1149,
+     528
+    ]
+   },
+   {
+    "title": "BUMP TEST (NATURAL FREQUENCIES)",
+    "rect": [
+     256,
+     2843,
+     1149,
+     336
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Copy to custom geometry",
+    "rect": [
+     865,
+     440,
+     187,
+     29
+    ]
+   },
+   {
+    "text": "Use",
+    "rect": [
+     1324,
+     2440,
+     48,
+     29
+    ]
+   },
+   {
+    "text": "Use",
+    "rect": [
+     1324,
+     2484,
+     48,
+     29
+    ]
+   },
+   {
+    "text": "Use",
+    "rect": [
+     1324,
+     2528,
+     48,
+     29
+    ]
+   },
+   {
+    "text": "Use",
+    "rect": [
+     1324,
+     2572,
+     48,
+     29
+    ]
+   },
+   {
+    "text": "Use",
+    "rect": [
+     1324,
+     2616,
+     48,
+     29
+    ]
+   },
+   {
+    "text": "Use",
+    "rect": [
+     1324,
+     2660,
+     48,
+     29
+    ]
+   },
+   {
+    "text": "Use",
+    "rect": [
+     1324,
+     2704,
+     48,
+     29
+    ]
+   },
+   {
+    "text": "Start bump test",
+    "rect": [
+     398,
+     2926,
+     122,
+     29
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1164,
+   808
+  ]
+ }
+}

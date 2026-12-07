@@ -1,0 +1,866 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="452.28pt" height="170.88pt" viewBox="-1.50 -1.50 452.28 170.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T16:04:06.021021</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 167.880094 
+L 449.280198 167.880094 
+L 449.280198 0 
+L 0 0 
+L 0 167.880094 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 32.850469 139.920562 
+L 192.514793 139.920562 
+L 192.514793 17.319312 
+L 32.850469 17.319312 
+L 32.850469 139.920562 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="me23dfcfa26" d="M 0 0 
+L 0 -3 
+" style="stroke: #14181d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#me23dfcfa26" x="40.107938" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="40.107938" y="148.508062" transform="rotate(-0 40.107938 148.508062)">start</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="112.824656" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="112.824656" y="148.508062" transform="rotate(-0 112.824656 148.508062)">middle</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="185.541373" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="185.541373" y="148.508062" transform="rotate(-0 185.541373 148.508062)">end</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="112.682631" y="159.643844" transform="rotate(-0 112.682631 159.643844)">position in the record</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="m215b636c4f" d="M 0 0 
+L 3 0 
+" style="stroke: #14181d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m215b636c4f" x="32.850469" y="131.465304" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="29.350469" y="134.009054" transform="rotate(-0 29.350469 134.009054)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m215b636c4f" x="32.850469" y="96.23506" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="29.350469" y="98.77881" transform="rotate(-0 29.350469 98.77881)">0.5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m215b636c4f" x="32.850469" y="61.004815" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="29.350469" y="63.548565" transform="rotate(-0 29.350469 63.548565)">1.0</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="11.99125" y="78.619937" transform="rotate(-90 11.99125 78.619937)">weight</text>
+    </g>
+   </g>
+   <g id="line2d_7">
+    <path d="M 40.107938 61.004815 
+L 185.257324 61.004815 
+L 185.257324 61.004815 
+" clip-path="url(#peccc10ead9)" style="fill: none; stroke-dasharray: 1.1,1.65; stroke-dashoffset: 0; stroke: #7b828c; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 40.107938 131.465304 
+L 41.812236 131.369846 
+L 43.800584 131.01793 
+L 45.788932 130.409498 
+L 47.777279 129.549037 
+L 49.765627 128.442893 
+L 51.753975 127.099223 
+L 54.026372 125.285542 
+L 56.29877 123.192089 
+L 58.855217 120.527741 
+L 61.695714 117.221692 
+L 64.82026 113.222512 
+L 68.512906 108.103771 
+L 73.34175 100.976371 
+L 85.271837 83.153464 
+L 88.964483 78.123094 
+L 92.089029 74.221107 
+L 94.929526 71.019688 
+L 97.485973 68.461422 
+L 99.758371 66.470662 
+L 102.030768 64.766549 
+L 104.019116 63.523564 
+L 106.007463 62.521818 
+L 107.995811 61.7687 
+L 109.984159 61.269763 
+L 111.972507 61.028688 
+L 113.676805 61.028688 
+L 115.665153 61.269763 
+L 117.6535 61.7687 
+L 119.641848 62.521818 
+L 121.630196 63.523564 
+L 123.618544 64.766549 
+L 125.890941 66.470662 
+L 128.163338 68.461422 
+L 130.719786 71.019688 
+L 133.276233 73.885229 
+L 136.116729 77.386963 
+L 139.525326 81.958309 
+L 143.502021 87.674809 
+L 150.035164 97.531787 
+L 156.568306 107.286144 
+L 160.545002 112.842482 
+L 163.953598 117.221692 
+L 166.794095 120.527741 
+L 169.350542 123.192089 
+L 171.906989 125.527937 
+L 174.179386 127.305361 
+L 176.451784 128.783561 
+L 178.440132 129.820264 
+L 180.428479 130.609284 
+L 182.416827 131.144802 
+L 184.405175 131.422868 
+L 185.257324 131.462651 
+L 185.257324 131.462651 
+" clip-path="url(#peccc10ead9)" style="fill: none; stroke: #1f5fa8; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 40.107938 125.828465 
+L 42.096286 125.70895 
+L 44.084634 125.351286 
+L 46.072981 124.758112 
+L 48.061329 123.933801 
+L 50.049677 122.884433 
+L 52.322074 121.419577 
+L 54.594472 119.685037 
+L 57.150919 117.432218 
+L 59.707366 114.886744 
+L 62.547863 111.75304 
+L 65.956459 107.632993 
+L 69.933154 102.443971 
+L 75.614148 94.609629 
+L 84.135638 82.87274 
+L 88.112334 77.788184 
+L 91.52093 73.790922 
+L 94.361427 70.780992 
+L 96.917874 68.361961 
+L 99.474321 66.248248 
+L 101.746718 64.64662 
+L 104.019116 63.322064 
+L 106.007463 62.400458 
+L 107.995811 61.707589 
+L 109.984159 61.248567 
+L 111.972507 61.026778 
+L 113.960854 61.043857 
+L 115.949202 61.299678 
+L 117.93755 61.792354 
+L 119.925898 62.518252 
+L 121.914245 63.472019 
+L 124.186643 64.831963 
+L 126.45904 66.467193 
+L 128.731438 68.361961 
+L 131.287885 70.780992 
+L 134.128382 73.790922 
+L 137.252928 77.44091 
+L 140.945574 82.123755 
+L 145.490369 88.267758 
+L 158.556654 106.186641 
+L 162.2493 110.756889 
+L 165.373846 114.284395 
+L 168.214343 117.163302 
+L 170.77079 119.450062 
+L 173.043188 121.217189 
+L 175.315585 122.716583 
+L 177.587982 123.933801 
+L 179.57633 124.758112 
+L 181.564678 125.351286 
+L 183.553026 125.70895 
+L 185.257324 125.826024 
+L 185.257324 125.826024 
+" clip-path="url(#peccc10ead9)" style="fill: none; stroke-dasharray: 5.5,2.2; stroke-dashoffset: 0; stroke: #454b54; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 40.107938 131.465304 
+L 43.232485 131.34899 
+L 46.072981 131.034176 
+L 48.913478 130.50093 
+L 51.469925 129.81054 
+L 54.026372 128.893711 
+L 56.582819 127.721455 
+L 58.855217 126.441167 
+L 61.127614 124.916298 
+L 63.400012 123.130055 
+L 65.672409 121.069677 
+L 67.944807 118.727711 
+L 70.501254 115.755419 
+L 73.057701 112.435368 
+L 75.898198 108.366541 
+L 79.022744 103.488619 
+L 82.99944 96.821886 
+L 94.361427 77.406268 
+L 97.201923 73.131297 
+L 99.758371 69.697442 
+L 102.030768 67.045527 
+L 104.019116 65.077938 
+L 105.723414 63.6781 
+L 107.427712 62.560025 
+L 109.13201 61.736691 
+L 110.552258 61.282769 
+L 111.972507 61.043961 
+L 113.392755 61.022216 
+L 114.813004 61.217711 
+L 116.233252 61.62885 
+L 117.6535 62.252286 
+L 119.357798 63.273393 
+L 121.062096 64.580952 
+L 122.766395 66.159858 
+L 124.754742 68.320607 
+L 127.02714 71.169192 
+L 129.583587 74.789631 
+L 132.424084 79.224838 
+L 136.116729 85.433861 
+L 147.478717 104.85603 
+L 150.603263 109.626691 
+L 153.44376 113.579569 
+L 156.000207 116.785559 
+L 158.556654 119.639164 
+L 161.113101 122.134737 
+L 163.385499 124.056756 
+L 165.657896 125.710434 
+L 167.930293 127.110714 
+L 170.202691 128.275896 
+L 172.759138 129.330963 
+L 175.315585 130.143689 
+L 178.156082 130.796457 
+L 180.996579 131.217443 
+L 184.121125 131.441396 
+L 185.257324 131.464349 
+L 185.257324 131.464349 
+" clip-path="url(#peccc10ead9)" style="fill: none; stroke-dasharray: 6.6,2.2,1.1,2.2; stroke-dashoffset: 0; stroke: #14181d; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 40.107938 131.494971 
+L 45.504882 131.601553 
+L 49.765627 131.888722 
+L 53.458273 132.358871 
+L 56.866869 133.019018 
+L 60.559515 133.968706 
+L 68.512906 136.120199 
+L 70.501254 136.391055 
+L 72.205552 136.423853 
+L 73.90985 136.214335 
+L 75.330098 135.813759 
+L 76.750347 135.173308 
+L 78.170595 134.262442 
+L 79.590843 133.053522 
+L 81.011092 131.523044 
+L 82.43134 129.652843 
+L 83.851589 127.431254 
+L 85.555887 124.296272 
+L 87.260185 120.658738 
+L 89.248532 115.81817 
+L 91.52093 109.598467 
+L 94.361427 101.056903 
+L 101.746718 78.34122 
+L 103.735066 73.086304 
+L 105.439364 69.176514 
+L 106.859613 66.424168 
+L 108.279861 64.191834 
+L 109.41606 62.811675 
+L 110.552258 61.812394 
+L 111.404407 61.321143 
+L 112.256556 61.055502 
+L 113.108705 61.01749 
+L 113.960854 61.207393 
+L 114.813004 61.623771 
+L 115.665153 62.263466 
+L 116.801351 63.455181 
+L 117.93755 65.01918 
+L 119.073749 66.934694 
+L 120.493997 69.784615 
+L 122.198295 73.795186 
+L 124.186643 79.142199 
+L 126.74309 86.761275 
+L 134.980531 112.007647 
+L 137.252928 117.967511 
+L 139.241276 122.539036 
+L 140.945574 125.927572 
+L 142.649872 128.806785 
+L 144.07012 130.816541 
+L 145.490369 132.481068 
+L 146.910617 133.816063 
+L 148.330866 134.843038 
+L 149.751114 135.588125 
+L 151.171362 136.08085 
+L 152.591611 136.35292 
+L 154.295909 136.434227 
+L 156.284257 136.262022 
+L 158.556654 135.81651 
+L 161.96525 134.883351 
+L 168.214343 133.150598 
+L 171.622939 132.45326 
+L 175.031535 131.976451 
+L 179.008231 131.656505 
+L 183.837075 131.504866 
+L 185.257324 131.495244 
+L 185.257324 131.495244 
+" clip-path="url(#peccc10ead9)" style="fill: none; stroke: #c2501f; stroke-width: 1.1"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 32.850469 139.920562 
+L 32.850469 17.319312 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 32.850469 139.920562 
+L 192.514793 139.920562 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-style: italic; font-size: 8.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="32.850469" y="12.319312" transform="rotate(-0 32.850469 12.319312)">(a)  The five windows</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_12">
+     <path d="M 34.23724 26.069312 
+L 42.63724 26.069312 
+L 51.03724 26.069312 
+" style="fill: none; stroke-dasharray: 1.1,1.65; stroke-dashoffset: 0; stroke: #7b828c; stroke-width: 1.1"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="56.63724" y="28.519312" transform="rotate(-0 56.63724 28.519312)">Rect</text>
+    </g>
+    <g id="line2d_13">
+     <path d="M 34.23724 34.256031 
+L 42.63724 34.256031 
+L 51.03724 34.256031 
+" style="fill: none; stroke: #1f5fa8; stroke-width: 1.1"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="56.63724" y="36.706031" transform="rotate(-0 56.63724 36.706031)">Hann</text>
+    </g>
+    <g id="line2d_14">
+     <path d="M 81.245522 26.069312 
+L 89.645522 26.069312 
+L 98.045522 26.069312 
+" style="fill: none; stroke-dasharray: 5.5,2.2; stroke-dashoffset: 0; stroke: #454b54; stroke-width: 1.1"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="103.645522" y="28.519312" transform="rotate(-0 103.645522 28.519312)">Hamming</text>
+    </g>
+    <g id="line2d_15">
+     <path d="M 81.245522 34.256031 
+L 89.645522 34.256031 
+L 98.045522 34.256031 
+" style="fill: none; stroke-dasharray: 6.6,2.2,1.1,2.2; stroke-dashoffset: 0; stroke: #14181d; stroke-width: 1.1"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="103.645522" y="36.706031" transform="rotate(-0 103.645522 36.706031)">Blackman</text>
+    </g>
+    <g id="line2d_16">
+     <path d="M 142.686928 26.069312 
+L 151.086928 26.069312 
+L 159.486928 26.069312 
+" style="fill: none; stroke: #c2501f; stroke-width: 1.1"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="165.086928" y="28.519312" transform="rotate(-0 165.086928 28.519312)">Flat-top</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 243.219793 139.920562 
+L 442.800198 139.920562 
+L 442.800198 17.319312 
+L 243.219793 17.319312 
+L 243.219793 139.920562 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="243.219793" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="243.219793" y="148.508062" transform="rotate(-0 243.219793 148.508062)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="270.190118" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="270.190118" y="148.508062" transform="rotate(-0 270.190118 148.508062)">0.1</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="297.160443" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="297.160443" y="148.508062" transform="rotate(-0 297.160443 148.508062)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="324.130768" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="324.130768" y="148.508062" transform="rotate(-0 324.130768 148.508062)">0.3</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="351.101093" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="351.101093" y="148.508062" transform="rotate(-0 351.101093 148.508062)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#me23dfcfa26" x="378.071418" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="378.071418" y="148.508062" transform="rotate(-0 378.071418 148.508062)">0.5</text>
+     </g>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="343.009996" y="159.632594" transform="rotate(-0 343.009996 159.632594)">distance of the tone from the nearest line (lines)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m215b636c4f" x="243.219793" y="139.920562" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="239.719793" y="142.464312" transform="rotate(-0 239.719793 142.464312)">−40</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m215b636c4f" x="243.219793" y="112.67584" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="239.719793" y="115.21959" transform="rotate(-0 239.719793 115.21959)">−30</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m215b636c4f" x="243.219793" y="85.431118" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="239.719793" y="87.974868" transform="rotate(-0 239.719793 87.974868)">−20</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m215b636c4f" x="243.219793" y="58.186396" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="239.719793" y="60.730146" transform="rotate(-0 239.719793 60.730146)">−10</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m215b636c4f" x="243.219793" y="30.941674" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #14181d" x="239.719793" y="33.485424" transform="rotate(-0 239.719793 33.485424)">0</text>
+     </g>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="219.844574" y="78.619937" transform="rotate(-90 219.844574 78.619937)">amplitude error (%)</text>
+    </g>
+   </g>
+   <g id="line2d_28">
+    <path d="M 243.219793 30.941674 
+L 245.916826 30.986487 
+L 248.613858 31.120901 
+L 251.310891 31.344835 
+L 254.007923 31.658157 
+L 256.704956 32.060682 
+L 259.401988 32.552172 
+L 262.099021 33.132334 
+L 264.796053 33.800827 
+L 267.493086 34.557255 
+L 270.190118 35.40117 
+L 272.887151 36.332074 
+L 275.584183 37.349416 
+L 278.281216 38.452597 
+L 280.978248 39.640963 
+L 283.675281 40.913815 
+L 286.372313 42.270401 
+L 289.069346 43.709922 
+L 291.766378 45.231529 
+L 294.463411 46.834328 
+L 297.160443 48.517375 
+L 299.857476 50.279681 
+L 302.554508 52.120211 
+L 305.251541 54.037884 
+L 307.948573 56.031577 
+L 310.645606 58.10012 
+L 313.342638 60.242304 
+L 316.039671 62.456876 
+L 318.736703 64.742543 
+L 321.433736 67.097971 
+L 324.130768 69.521787 
+L 326.827801 72.012581 
+L 329.524833 74.568904 
+L 332.221866 77.189273 
+L 334.918898 79.872167 
+L 337.615931 82.616035 
+L 340.312963 85.419289 
+L 343.009996 88.280311 
+L 345.707028 91.197452 
+L 348.404061 94.169034 
+L 351.101093 97.193349 
+L 353.798126 100.268663 
+L 356.495158 103.393215 
+L 359.192191 106.56522 
+L 361.889223 109.78287 
+L 364.586256 113.044333 
+L 367.283288 116.347755 
+L 369.980321 119.691266 
+L 372.677353 123.072975 
+L 375.374386 126.490972 
+L 378.071418 129.943335 
+" clip-path="url(#p61b82d3b84)" style="fill: none; stroke-dasharray: 1.1,1.65; stroke-dashoffset: 0; stroke: #7b828c; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 243.219793 30.941674 
+L 245.916826 30.959244 
+L 248.613858 31.011951 
+L 251.310891 31.099776 
+L 254.007923 31.222694 
+L 256.704956 31.380666 
+L 259.401988 31.573643 
+L 262.099021 31.801565 
+L 264.796053 32.064361 
+L 267.493086 32.36195 
+L 270.190118 32.69424 
+L 272.887151 33.061128 
+L 275.584183 33.4625 
+L 278.281216 33.898232 
+L 280.978248 34.36819 
+L 283.675281 34.872227 
+L 286.372313 35.410188 
+L 289.069346 35.981907 
+L 291.766378 36.587207 
+L 294.463411 37.225902 
+L 297.160443 37.897795 
+L 299.857476 38.602679 
+L 302.554508 39.340337 
+L 305.251541 40.110542 
+L 307.948573 40.913058 
+L 310.645606 41.747638 
+L 313.342638 42.614026 
+L 316.039671 43.511958 
+L 318.736703 44.441158 
+L 321.433736 45.401342 
+L 324.130768 46.392218 
+L 326.827801 47.413483 
+L 329.524833 48.464826 
+L 332.221866 49.545928 
+L 334.918898 50.65646 
+L 337.615931 51.796086 
+L 340.312963 52.964459 
+L 343.009996 54.161228 
+L 345.707028 55.386031 
+L 348.404061 56.638498 
+L 351.101093 57.918253 
+L 353.798126 59.224911 
+L 356.495158 60.558081 
+L 359.192191 61.917362 
+L 361.889223 63.30235 
+L 364.586256 64.712631 
+L 367.283288 66.147785 
+L 369.980321 67.607385 
+L 372.677353 69.091 
+L 375.374386 70.598191 
+L 378.071418 72.128511 
+" clip-path="url(#p61b82d3b84)" style="fill: none; stroke: #1f5fa8; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 243.219793 30.941674 
+L 245.916826 30.96328 
+L 248.613858 31.028092 
+L 251.310891 31.136082 
+L 254.007923 31.287208 
+L 256.704956 31.481411 
+L 259.401988 31.718612 
+L 262.099021 31.998719 
+L 264.796053 32.321619 
+L 267.493086 32.687186 
+L 270.190118 33.095273 
+L 272.887151 33.545721 
+L 275.584183 34.038349 
+L 278.281216 34.572964 
+L 280.978248 35.149354 
+L 283.675281 35.767291 
+L 286.372313 36.426531 
+L 289.069346 37.126816 
+L 291.766378 37.867867 
+L 294.463411 38.649395 
+L 297.160443 39.47109 
+L 299.857476 40.332632 
+L 302.554508 41.233681 
+L 305.251541 42.173883 
+L 307.948573 43.152872 
+L 310.645606 44.170264 
+L 313.342638 45.225662 
+L 316.039671 46.318655 
+L 318.736703 47.448815 
+L 321.433736 48.615705 
+L 324.130768 49.818872 
+L 326.827801 51.057847 
+L 329.524833 52.332154 
+L 332.221866 53.641298 
+L 334.918898 54.984775 
+L 337.615931 56.362069 
+L 340.312963 57.772651 
+L 343.009996 59.215979 
+L 345.707028 60.691501 
+L 348.404061 62.198655 
+L 351.101093 63.736866 
+L 353.798126 65.30555 
+L 356.495158 66.904113 
+L 359.192191 68.531949 
+L 361.889223 70.188445 
+L 364.586256 71.872977 
+L 367.283288 73.584914 
+L 369.980321 75.323616 
+L 372.677353 77.088432 
+L 375.374386 78.878707 
+L 378.071418 80.693777 
+" clip-path="url(#p61b82d3b84)" style="fill: none; stroke-dasharray: 5.5,2.2; stroke-dashoffset: 0; stroke: #454b54; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 243.219793 30.941674 
+L 245.916826 30.955352 
+L 248.613858 30.996385 
+L 251.310891 31.06476 
+L 254.007923 31.16046 
+L 256.704956 31.283459 
+L 259.401988 31.433726 
+L 262.099021 31.61122 
+L 264.796053 31.815895 
+L 267.493086 32.047697 
+L 270.190118 32.306565 
+L 272.887151 32.59243 
+L 275.584183 32.905217 
+L 278.281216 33.244844 
+L 280.978248 33.611223 
+L 283.675281 34.004255 
+L 286.372313 34.423839 
+L 289.069346 34.869863 
+L 291.766378 35.342212 
+L 294.463411 35.840761 
+L 297.160443 36.365379 
+L 299.857476 36.915929 
+L 302.554508 37.492268 
+L 305.251541 38.094244 
+L 307.948573 38.721701 
+L 310.645606 39.374474 
+L 313.342638 40.052395 
+L 316.039671 40.755285 
+L 318.736703 41.482963 
+L 321.433736 42.235239 
+L 324.130768 43.011918 
+L 326.827801 43.8128 
+L 329.524833 44.637676 
+L 332.221866 45.486334 
+L 334.918898 46.358555 
+L 337.615931 47.254113 
+L 340.312963 48.172779 
+L 343.009996 49.114317 
+L 345.707028 50.078484 
+L 348.404061 51.065034 
+L 351.101093 52.073714 
+L 353.798126 53.104267 
+L 356.495158 54.156431 
+L 359.192191 55.229938 
+L 361.889223 56.324515 
+L 364.586256 57.439885 
+L 367.283288 58.575765 
+L 369.980321 59.731869 
+L 372.677353 60.907906 
+L 375.374386 62.10358 
+L 378.071418 63.318592 
+" clip-path="url(#p61b82d3b84)" style="fill: none; stroke-dasharray: 6.6,2.2,1.1,2.2; stroke-dashoffset: 0; stroke: #14181d; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 243.219793 30.941674 
+L 245.916826 30.941477 
+L 248.613858 30.94089 
+L 251.310891 30.939916 
+L 254.007923 30.938564 
+L 256.704956 30.936844 
+L 259.401988 30.934772 
+L 262.099021 30.932365 
+L 264.796053 30.929643 
+L 267.493086 30.926631 
+L 270.190118 30.923355 
+L 272.887151 30.919847 
+L 275.584183 30.916138 
+L 278.281216 30.912266 
+L 280.978248 30.90827 
+L 283.675281 30.904193 
+L 286.372313 30.90008 
+L 289.069346 30.89598 
+L 291.766378 30.891944 
+L 294.463411 30.888027 
+L 297.160443 30.884287 
+L 299.857476 30.880784 
+L 302.554508 30.877581 
+L 305.251541 30.874744 
+L 307.948573 30.872341 
+L 310.645606 30.870446 
+L 313.342638 30.869132 
+L 316.039671 30.868475 
+L 318.736703 30.868556 
+L 321.433736 30.869457 
+L 324.130768 30.871262 
+L 326.827801 30.874059 
+L 329.524833 30.877938 
+L 332.221866 30.88299 
+L 334.918898 30.88931 
+L 337.615931 30.896995 
+L 340.312963 30.906143 
+L 343.009996 30.916857 
+L 345.707028 30.929239 
+L 348.404061 30.943394 
+L 351.101093 30.959431 
+L 353.798126 30.977458 
+L 356.495158 30.997586 
+L 359.192191 31.019929 
+L 361.889223 31.044602 
+L 364.586256 31.071722 
+L 367.283288 31.101405 
+L 369.980321 31.133773 
+L 372.677353 31.168947 
+L 375.374386 31.20705 
+L 378.071418 31.248205 
+" clip-path="url(#p61b82d3b84)" style="fill: none; stroke: #c2501f; stroke-width: 1.1"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 243.219793 139.920562 
+L 243.219793 17.319312 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 243.219793 139.920562 
+L 442.800198 139.920562 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #c2501f" x="380.229044" y="32.911799" transform="rotate(-0 380.229044 32.911799)">Flat−top −0.1 %</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="380.229044" y="64.956482" transform="rotate(-0 380.229044 64.956482)">Blackman −11.9 %</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #1f5fa8" x="380.229044" y="74.764582" transform="rotate(-0 380.229044 74.764582)">Hann −15.1 %</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #454b54" x="380.229044" y="84.598385" transform="rotate(-0 380.229044 84.598385)">Hamming −18.3 %</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #7b828c" x="380.229044" y="131.581226" transform="rotate(-0 380.229044 131.581226)">Rect −36.3 %</text>
+   </g>
+   <g id="text_33">
+    <text style="font-style: italic; font-size: 8.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="243.219793" y="12.319312" transform="rotate(-0 243.219793 12.319312)">(b)  Reading of a tone between two lines</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="peccc10ead9">
+   <rect x="32.850469" y="17.319312" width="159.664324" height="122.60125"/>
+  </clipPath>
+  <clipPath id="p61b82d3b84">
+   <rect x="243.219793" y="17.319312" width="199.580405" height="122.60125"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,430 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "VELOCITY SPECTRUM \u00b7 ADXL345 (MOUNTED) \u00b7 AXIS Z",
+    "rect": [
+     256,
+     253,
+     1153,
+     600
+    ]
+   },
+   {
+    "title": "PEAKS \u00b7 VELOCITY",
+    "rect": [
+     256,
+     865,
+     476,
+     332
+    ]
+   },
+   {
+    "title": "WAVEFORM \u00b7 ADXL Z",
+    "rect": [
+     744,
+     865,
+     665,
+     332
+    ]
+   },
+   {
+    "title": "ENVELOPE SPECTRUM (BEARING DEMODULATION) \u00b7 BAND 150\u2013380 HZ",
+    "rect": [
+     256,
+     1209,
+     571,
+     400
+    ]
+   },
+   {
+    "title": "ORDER AMPLITUDES (VELOCITY, MM/S RMS)",
+    "rect": [
+     839,
+     1209,
+     570,
+     400
+    ]
+   },
+   {
+    "title": "PER-AXIS VELOCITY RMS",
+    "rect": [
+     256,
+     1621,
+     571,
+     353
+    ]
+   },
+   {
+    "title": "WATERFALL \u00b7 ADXL_Z",
+    "rect": [
+     839,
+     1621,
+     570,
+     353
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Measurement setup\u2026",
+    "rect": [
+     1250,
+     70,
+     159,
+     29
+    ]
+   },
+   {
+    "text": "Harmonics 1X\u201310X",
+    "rect": [
+     482,
+     206,
+     137,
+     22
+    ]
+   },
+   {
+    "text": "Bearing",
+    "rect": [
+     627,
+     206,
+     78,
+     22
+    ]
+   },
+   {
+    "text": "2\u00d7 line freq",
+    "rect": [
+     713,
+     206,
+     99,
+     22
+    ]
+   },
+   {
+    "text": "Gear / blade",
+    "rect": [
+     820,
+     206,
+     102,
+     22
+    ]
+   },
+   {
+    "text": "Six bands",
+    "rect": [
+     930,
+     206,
+     69,
+     22
+    ]
+   },
+   {
+    "text": "Measure",
+    "rect": [
+     1080,
+     199,
+     78,
+     29
+    ]
+   },
+   {
+    "text": "Refresh",
+    "rect": [
+     1164,
+     199,
+     71,
+     29
+    ]
+   },
+   {
+    "text": "Reset zoom",
+    "rect": [
+     1241,
+     199,
+     97,
+     29
+    ]
+   },
+   {
+    "text": "CSV",
+    "rect": [
+     1344,
+     199,
+     50,
+     29
+    ]
+   },
+   {
+    "text": "Clear cursors",
+    "rect": [
+     1206,
+     709,
+     85,
+     22
+    ]
+   },
+   {
+    "text": "Copy read-out",
+    "rect": [
+     1299,
+     709,
+     95,
+     22
+    ]
+   },
+   {
+    "text": "Capture waveform",
+    "rect": [
+     759,
+     1156,
+     115,
+     22
+    ]
+   },
+   {
+    "text": "Envelope band\u2026",
+    "rect": [
+     706,
+     1222,
+     106,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1153,
+   1920
+  ]
+ },
+ "full": {
+  "cards": [
+   {
+    "title": "VELOCITY SPECTRUM \u00b7 ADXL345 (MOUNTED) \u00b7 AXIS Z",
+    "rect": [
+     0,
+     183,
+     1153,
+     600
+    ]
+   },
+   {
+    "title": "PEAKS \u00b7 VELOCITY",
+    "rect": [
+     0,
+     795,
+     476,
+     332
+    ]
+   },
+   {
+    "title": "WAVEFORM \u00b7 ADXL Z",
+    "rect": [
+     488,
+     795,
+     665,
+     332
+    ]
+   },
+   {
+    "title": "ENVELOPE SPECTRUM (BEARING DEMODULATION) \u00b7 BAND 150\u2013380 HZ",
+    "rect": [
+     0,
+     1139,
+     571,
+     400
+    ]
+   },
+   {
+    "title": "ORDER AMPLITUDES (VELOCITY, MM/S RMS)",
+    "rect": [
+     583,
+     1139,
+     570,
+     400
+    ]
+   },
+   {
+    "title": "PER-AXIS VELOCITY RMS",
+    "rect": [
+     0,
+     1551,
+     571,
+     353
+    ]
+   },
+   {
+    "title": "WATERFALL \u00b7 ADXL_Z",
+    "rect": [
+     583,
+     1551,
+     570,
+     353
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Measurement setup\u2026",
+    "rect": [
+     994,
+     0,
+     159,
+     29
+    ]
+   },
+   {
+    "text": "Harmonics 1X\u201310X",
+    "rect": [
+     226,
+     136,
+     137,
+     22
+    ]
+   },
+   {
+    "text": "Bearing",
+    "rect": [
+     371,
+     136,
+     78,
+     22
+    ]
+   },
+   {
+    "text": "2\u00d7 line freq",
+    "rect": [
+     457,
+     136,
+     99,
+     22
+    ]
+   },
+   {
+    "text": "Gear / blade",
+    "rect": [
+     564,
+     136,
+     102,
+     22
+    ]
+   },
+   {
+    "text": "Six bands",
+    "rect": [
+     674,
+     136,
+     69,
+     22
+    ]
+   },
+   {
+    "text": "Measure",
+    "rect": [
+     824,
+     129,
+     78,
+     29
+    ]
+   },
+   {
+    "text": "Refresh",
+    "rect": [
+     908,
+     129,
+     71,
+     29
+    ]
+   },
+   {
+    "text": "Reset zoom",
+    "rect": [
+     985,
+     129,
+     97,
+     29
+    ]
+   },
+   {
+    "text": "CSV",
+    "rect": [
+     1088,
+     129,
+     50,
+     29
+    ]
+   },
+   {
+    "text": "Clear cursors",
+    "rect": [
+     950,
+     639,
+     85,
+     22
+    ]
+   },
+   {
+    "text": "Copy read-out",
+    "rect": [
+     1043,
+     639,
+     95,
+     22
+    ]
+   },
+   {
+    "text": "Capture waveform",
+    "rect": [
+     503,
+     1086,
+     115,
+     22
+    ]
+   },
+   {
+    "text": "Envelope band\u2026",
+    "rect": [
+     450,
+     1152,
+     106,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1153,
+   1920
+  ]
+ }
+}

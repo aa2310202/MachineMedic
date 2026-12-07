@@ -1,0 +1,754 @@
+{
+ "window": {
+  "cards": [
+   {
+    "title": "",
+    "rect": [
+     256,
+     114,
+     1153,
+     76
+    ]
+   },
+   {
+    "title": "QUICK START",
+    "rect": [
+     256,
+     202,
+     1153,
+     596
+    ]
+   },
+   {
+    "title": "TEST BENCH",
+    "rect": [
+     256,
+     810,
+     1153,
+     594
+    ]
+   },
+   {
+    "title": "MOUNTING THE SENSOR CORRECTLY",
+    "rect": [
+     256,
+     1416,
+     571,
+     423
+    ]
+   },
+   {
+    "title": "DEVICE CONTROLS (ROTARY ENCODER)",
+    "rect": [
+     839,
+     1416,
+     570,
+     497
+    ]
+   },
+   {
+    "title": "GLOSSARY",
+    "rect": [
+     256,
+     1925,
+     571,
+     2103
+    ]
+   },
+   {
+    "title": "KEYBOARD SHORTCUTS",
+    "rect": [
+     839,
+     1925,
+     570,
+     639
+    ]
+   },
+   {
+    "title": "TROUBLESHOOTING",
+    "rect": [
+     839,
+     2576,
+     570,
+     627
+    ]
+   },
+   {
+    "title": "DEVICE LIVE SCREENS",
+    "rect": [
+     256,
+     4040,
+     571,
+     884
+    ]
+   },
+   {
+    "title": "DOCUMENTATION",
+    "rect": [
+     839,
+     4040,
+     570,
+     689
+    ]
+   },
+   {
+    "title": "ABOUT MACHINEMEDIC",
+    "rect": [
+     839,
+     4741,
+     570,
+     307
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Disconnect",
+    "rect": [
+     1180,
+     17,
+     79,
+     22
+    ]
+   },
+   {
+    "text": "mm/s \u00b7 g \u00b7 Hz",
+    "rect": [
+     1269,
+     13,
+     110,
+     30
+    ]
+   },
+   {
+    "text": "Open the Test Bench",
+    "rect": [
+     1222,
+     823,
+     172,
+     29
+    ]
+   },
+   {
+    "text": "Open troubleshooting.md",
+    "rect": [
+     1238,
+     3160,
+     156,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4108,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4108,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4156,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4156,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4192,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4192,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4240,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4240,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4276,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4276,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4324,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4324,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4372,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4372,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4408,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4408,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4456,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4456,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4492,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4492,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4540,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4540,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4576,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4576,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1266,
+     4624,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1319,
+     4624,
+     56,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1440,
+   900
+  ],
+  "nav": [
+   0,
+   56,
+   236,
+   822
+  ],
+  "page": [
+   256,
+   70,
+   1153,
+   4994
+  ]
+ },
+ "full": {
+  "cards": [
+   {
+    "title": "",
+    "rect": [
+     0,
+     44,
+     1153,
+     76
+    ]
+   },
+   {
+    "title": "QUICK START",
+    "rect": [
+     0,
+     132,
+     1153,
+     596
+    ]
+   },
+   {
+    "title": "TEST BENCH",
+    "rect": [
+     0,
+     740,
+     1153,
+     594
+    ]
+   },
+   {
+    "title": "MOUNTING THE SENSOR CORRECTLY",
+    "rect": [
+     0,
+     1346,
+     571,
+     423
+    ]
+   },
+   {
+    "title": "DEVICE CONTROLS (ROTARY ENCODER)",
+    "rect": [
+     583,
+     1346,
+     570,
+     497
+    ]
+   },
+   {
+    "title": "GLOSSARY",
+    "rect": [
+     0,
+     1855,
+     571,
+     2103
+    ]
+   },
+   {
+    "title": "KEYBOARD SHORTCUTS",
+    "rect": [
+     583,
+     1855,
+     570,
+     639
+    ]
+   },
+   {
+    "title": "TROUBLESHOOTING",
+    "rect": [
+     583,
+     2506,
+     570,
+     627
+    ]
+   },
+   {
+    "title": "DEVICE LIVE SCREENS",
+    "rect": [
+     0,
+     3970,
+     571,
+     884
+    ]
+   },
+   {
+    "title": "DOCUMENTATION",
+    "rect": [
+     583,
+     3970,
+     570,
+     689
+    ]
+   },
+   {
+    "title": "ABOUT MACHINEMEDIC",
+    "rect": [
+     583,
+     4671,
+     570,
+     307
+    ]
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Open the Test Bench",
+    "rect": [
+     966,
+     753,
+     172,
+     29
+    ]
+   },
+   {
+    "text": "Open troubleshooting.md",
+    "rect": [
+     982,
+     3090,
+     156,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4038,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4038,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4086,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4086,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4122,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4122,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4170,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4170,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4206,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4206,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4254,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4254,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4302,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4302,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4338,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4338,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4386,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4386,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4422,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4422,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4470,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4470,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4506,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4506,
+     56,
+     22
+    ]
+   },
+   {
+    "text": "Open",
+    "rect": [
+     1010,
+     4554,
+     47,
+     22
+    ]
+   },
+   {
+    "text": "GitHub",
+    "rect": [
+     1063,
+     4554,
+     56,
+     22
+    ]
+   }
+  ],
+  "size": [
+   1153,
+   4994
+  ]
+ }
+}

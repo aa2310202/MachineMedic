@@ -1,0 +1,165 @@
+# SPDX-License-Identifier: MIT
+name: CI
+
+# Despite the file name this is the whole test suite: firmware compile, host
+# C++ tests, display snapshots, golden protocol frames, Python tools tests and
+# the desktop app (tests on Windows, MachineMedic.exe built and self-checked).
+on:
+  push:
+    paths:
+      - "firmware/**"
+      - "tools/**"
+      - "desktop/**"
+      - "docs/images/oled/**"
+      - ".github/workflows/firmware.yml"
+  pull_request:
+    paths:
+      - "firmware/**"
+      - "tools/**"
+      - "desktop/**"
+      - "docs/images/oled/**"
+      - ".github/workflows/firmware.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+# One place for the versions the firmware is tested with. ArduinoBLE is
+# load-bearing: src/comms/Links.cpp uses its internal ATT/HCI headers.
+env:
+  FQBN: arduino:mbed_nano:nano33ble
+  CORE: arduino:mbed_nano@4.5.0
+  LIBS: ArduinoBLE@2.1.1 U8g2@2.36.19 Arduino_BMI270_BMM150@1.2.4
+
+jobs:
+  compile:
+    name: Compile (Nano 33 BLE Sense)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install arduino-cli
+        uses: arduino/setup-arduino-cli@v2
+
+      - name: Install core and libraries (pinned)
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install "$CORE"
+          arduino-cli lib install $LIBS
+
+      - name: Compile MachineMedic
+        run: arduino-cli compile --fqbn "$FQBN" --warnings default firmware/MachineMedic
+
+      - name: Compile hardware bring-up sketches
+        run: |
+          for d in firmware/hardware-tests/*/; do
+            echo "::group::$d"
+            arduino-cli compile --fqbn "$FQBN" "$d"
+            echo "::endgroup::"
+          done
+
+  host-tests:
+    name: DSP + diagnosis unit tests (${{ matrix.cxx }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        cxx: [g++, clang++]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and run
+        working-directory: firmware/tests
+        env:
+          CXX: ${{ matrix.cxx }}
+        run: bash run_tests.sh
+
+  ui-snapshots:
+    name: OLED UI snapshots
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow
+        run: python -m pip install Pillow
+      - name: Install arduino-cli and U8g2 (pinned)
+        uses: arduino/setup-arduino-cli@v2
+      - run: |
+          arduino-cli core update-index
+          arduino-cli lib install U8g2@2.36.19
+      - name: Build, run (scene checks) and render PNGs
+        env:
+          PYTHON: python
+        run: |
+          # arduino-cli installs to ~/Arduino/libraries by default
+          export U8G2_SRC="$HOME/Arduino/libraries/U8g2/src"
+          sh firmware/tests/ui_snapshots/build.sh
+
+  tools-tests:
+    name: Python tools tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # test_mmproto.py only needs the protocol library (stdlib); pyserial/bleak
+      # are for mm_cli.py and are not needed here.
+      - run: python tools/test_mmproto.py
+
+  golden-frames:
+    name: Golden frames (firmware comms layer)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Builds the real src/comms + Settings.cpp on the host and runs its
+      # self-checks against docs/protocol.md (exit code != 0 on a mismatch).
+      # The tools and desktop jobs decode the COMMITTED frames, so this job is
+      # what notices firmware changes that were not regenerated.
+      - name: Regenerate and compare
+        run: |
+          bash firmware/tests/comms_golden/build.sh "$RUNNER_TEMP/golden"
+          # The settings registry pages hold no libm results, so they must match
+          # byte for byte. Other frames may differ in a last float digit between
+          # compilers / C libraries: report them, do not fail.
+          for f in schema.bin getall.bin; do
+            if ! cmp -s "$RUNNER_TEMP/golden/$f" "firmware/tests/comms_golden/frames/$f"; then
+              echo "::error file=firmware/tests/comms_golden/frames/$f::stale: regenerate it (firmware/tests/comms_golden/README.md)"
+              exit 1
+            fi
+          done
+          for f in "$RUNNER_TEMP"/golden/*; do
+            n="$(basename "$f")"
+            cmp -s "$f" "firmware/tests/comms_golden/frames/$n" || echo "::warning file=firmware/tests/comms_golden/frames/$n::differs from a fresh build; regenerate if a payload changed"
+          done
+
+  desktop:
+    name: Desktop app (tests + MachineMedic.exe)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the pinned packages
+        run: python -m pip install -r desktop/requirements-build.txt
+      - name: Tests (offscreen Qt, simulator; also tools/test_mmproto.py)
+        run: python -I desktop/tests/run_all.py
+      - name: Build MachineMedic.exe
+        run: python -m PyInstaller desktop/MachineMedic.spec --noconfirm --clean --log-level WARN --distpath dist --workpath build
+      - name: Self-check of the built exe (imports, pages, demo, Test Bench streaming)
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath dist/MachineMedic.exe -ArgumentList @("--selfcheck", "selfcheck.json") -PassThru -Wait
+          Get-Content selfcheck.json
+          if ($p.ExitCode -ne 0) { exit 1 }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MachineMedic-exe
+          path: dist/MachineMedic.exe
+          if-no-files-found: error

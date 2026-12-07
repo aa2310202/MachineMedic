@@ -1,0 +1,1259 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="464.38pt" height="267.92pt" viewBox="-1.50 -1.50 464.38 267.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T16:04:07.992837</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 264.91725 
+L 461.3832 264.91725 
+L 461.3832 -0 
+L 0 -0 
+L 0 264.91725 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.48 105.77125 
+L 113.4 105.77125 
+L 113.4 16.99125 
+L 6.48 16.99125 
+L 6.48 105.77125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m08df300ff0" d="M 0 0 
+L 0 -3 
+" style="stroke: #14181d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m08df300ff0" x="16.566792" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="16.566792" y="113.67125" transform="rotate(-0 16.566792 113.67125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m08df300ff0" x="26.653585" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="26.653585" y="113.67125" transform="rotate(-0 26.653585 113.67125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m08df300ff0" x="36.740377" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="36.740377" y="113.67125" transform="rotate(-0 36.740377 113.67125)">3</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m08df300ff0" x="46.82717" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="46.82717" y="113.67125" transform="rotate(-0 46.82717 113.67125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m08df300ff0" x="56.913962" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="56.913962" y="113.67125" transform="rotate(-0 56.913962 113.67125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m08df300ff0" x="67.000755" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="67.000755" y="113.67125" transform="rotate(-0 67.000755 113.67125)">6</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m08df300ff0" x="77.087547" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="77.087547" y="113.67125" transform="rotate(-0 77.087547 113.67125)">7</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m08df300ff0" x="87.17434" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="87.17434" y="113.67125" transform="rotate(-0 87.17434 113.67125)">8</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m08df300ff0" x="97.261132" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="97.261132" y="113.67125" transform="rotate(-0 97.261132 113.67125)">9</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m08df300ff0" x="107.347925" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="107.347925" y="113.67125" transform="rotate(-0 107.347925 113.67125)">10</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="LineCollection_1">
+    <path d="M 16.566792 105.77125 
+L 16.566792 46.584583 
+" clip-path="url(#p16c4a7c2c3)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 26.653585 105.77125 
+L 26.653585 101.036317 
+" clip-path="url(#p16c4a7c2c3)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 36.740377 105.77125 
+L 36.740377 103.403783 
+" clip-path="url(#p16c4a7c2c3)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="line2d_11"/>
+   <g id="line2d_12"/>
+   <g id="patch_3">
+    <path d="M 6.48 105.77125 
+L 113.4 105.77125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(65.583337 26.10525)">1X dominates,</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(91.44565 33.675562)">radial</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="6.48" y="11.99125" transform="rotate(-0 6.48 11.99125)">Unbalance</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 118.2 105.77125 
+L 225.12 105.77125 
+L 225.12 16.99125 
+L 118.2 16.99125 
+L 118.2 105.77125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_11">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m08df300ff0" x="128.286792" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="128.286792" y="113.67125" transform="rotate(-0 128.286792 113.67125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m08df300ff0" x="138.373585" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="138.373585" y="113.67125" transform="rotate(-0 138.373585 113.67125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m08df300ff0" x="148.460377" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="148.460377" y="113.67125" transform="rotate(-0 148.460377 113.67125)">3</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m08df300ff0" x="158.54717" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="158.54717" y="113.67125" transform="rotate(-0 158.54717 113.67125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m08df300ff0" x="168.633962" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="168.633962" y="113.67125" transform="rotate(-0 168.633962 113.67125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m08df300ff0" x="178.720755" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="178.720755" y="113.67125" transform="rotate(-0 178.720755 113.67125)">6</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m08df300ff0" x="188.807547" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="188.807547" y="113.67125" transform="rotate(-0 188.807547 113.67125)">7</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m08df300ff0" x="198.89434" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="198.89434" y="113.67125" transform="rotate(-0 198.89434 113.67125)">8</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m08df300ff0" x="208.981132" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="208.981132" y="113.67125" transform="rotate(-0 208.981132 113.67125)">9</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m08df300ff0" x="219.067925" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="219.067925" y="113.67125" transform="rotate(-0 219.067925 113.67125)">10</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="LineCollection_4">
+    <path d="M 128.286792 105.77125 
+L 128.286792 70.25925 
+" clip-path="url(#p078e2bb4f7)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_5">
+    <path d="M 138.373585 105.77125 
+L 138.373585 46.584583 
+" clip-path="url(#p078e2bb4f7)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_6">
+    <path d="M 148.460377 105.77125 
+L 148.460377 85.055917 
+" clip-path="url(#p078e2bb4f7)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_7">
+    <path d="M 158.54717 105.77125 
+L 158.54717 99.852583 
+" clip-path="url(#p078e2bb4f7)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 118.2 105.77125 
+L 225.12 105.77125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(166.002588 26.114812)">2X (and 3X) high,</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(184.047025 33.697556)">strong axial</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="118.2" y="11.99125" transform="rotate(-0 118.2 11.99125)">Misalignment</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 229.92 105.77125 
+L 336.84 105.77125 
+L 336.84 16.99125 
+L 229.92 16.99125 
+L 229.92 105.77125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_21">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m08df300ff0" x="240.006792" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="240.006792" y="113.67125" transform="rotate(-0 240.006792 113.67125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m08df300ff0" x="250.093585" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="250.093585" y="113.67125" transform="rotate(-0 250.093585 113.67125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m08df300ff0" x="260.180377" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="260.180377" y="113.67125" transform="rotate(-0 260.180377 113.67125)">3</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m08df300ff0" x="270.26717" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="270.26717" y="113.67125" transform="rotate(-0 270.26717 113.67125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m08df300ff0" x="280.353962" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="280.353962" y="113.67125" transform="rotate(-0 280.353962 113.67125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m08df300ff0" x="290.440755" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="290.440755" y="113.67125" transform="rotate(-0 290.440755 113.67125)">6</text>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m08df300ff0" x="300.527547" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="300.527547" y="113.67125" transform="rotate(-0 300.527547 113.67125)">7</text>
+     </g>
+    </g>
+    <g id="xtick_28">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m08df300ff0" x="310.61434" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="310.61434" y="113.67125" transform="rotate(-0 310.61434 113.67125)">8</text>
+     </g>
+    </g>
+    <g id="xtick_29">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m08df300ff0" x="320.701132" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="320.701132" y="113.67125" transform="rotate(-0 320.701132 113.67125)">9</text>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m08df300ff0" x="330.787925" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="330.787925" y="113.67125" transform="rotate(-0 330.787925 113.67125)">10</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6"/>
+   <g id="LineCollection_8">
+    <path d="M 234.963396 105.77125 
+L 234.963396 93.933917 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_9">
+    <path d="M 240.006792 105.77125 
+L 240.006792 64.340583 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_10">
+    <path d="M 245.050189 105.77125 
+L 245.050189 96.89325 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_11">
+    <path d="M 250.093585 105.77125 
+L 250.093585 76.177917 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_12">
+    <path d="M 255.136981 105.77125 
+L 255.136981 98.66885 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_13">
+    <path d="M 260.180377 105.77125 
+L 260.180377 80.91285 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_14">
+    <path d="M 270.26717 105.77125 
+L 270.26717 85.647783 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_15">
+    <path d="M 280.353962 105.77125 
+L 280.353962 89.79085 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_16">
+    <path d="M 290.440755 105.77125 
+L 290.440755 92.750183 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_17">
+    <path d="M 300.527547 105.77125 
+L 300.527547 96.301383 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_18">
+    <path d="M 310.61434 105.77125 
+L 310.61434 98.66885 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_19">
+    <path d="M 320.701132 105.77125 
+L 320.701132 101.036317 
+" clip-path="url(#p5985237814)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 229.92 105.77125 
+L 336.84 105.77125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(278.65015 26.114812)">many harmonics,</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(298.619837 33.685125)">half orders</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="229.92" y="11.99125" transform="rotate(-0 229.92 11.99125)">Looseness</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_8">
+    <path d="M 341.64 105.77125 
+L 448.56 105.77125 
+L 448.56 16.99125 
+L 341.64 16.99125 
+L 341.64 105.77125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_31">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m08df300ff0" x="351.726792" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="351.726792" y="113.67125" transform="rotate(-0 351.726792 113.67125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m08df300ff0" x="361.813585" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="361.813585" y="113.67125" transform="rotate(-0 361.813585 113.67125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_33">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m08df300ff0" x="371.900377" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="371.900377" y="113.67125" transform="rotate(-0 371.900377 113.67125)">3</text>
+     </g>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m08df300ff0" x="381.98717" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="381.98717" y="113.67125" transform="rotate(-0 381.98717 113.67125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_35">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m08df300ff0" x="392.073962" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="392.073962" y="113.67125" transform="rotate(-0 392.073962 113.67125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_36">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m08df300ff0" x="402.160755" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="402.160755" y="113.67125" transform="rotate(-0 402.160755 113.67125)">6</text>
+     </g>
+    </g>
+    <g id="xtick_37">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m08df300ff0" x="412.247547" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="412.247547" y="113.67125" transform="rotate(-0 412.247547 113.67125)">7</text>
+     </g>
+    </g>
+    <g id="xtick_38">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#m08df300ff0" x="422.33434" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="422.33434" y="113.67125" transform="rotate(-0 422.33434 113.67125)">8</text>
+     </g>
+    </g>
+    <g id="xtick_39">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m08df300ff0" x="432.421132" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_45">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="432.421132" y="113.67125" transform="rotate(-0 432.421132 113.67125)">9</text>
+     </g>
+    </g>
+    <g id="xtick_40">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#m08df300ff0" x="442.507925" y="105.77125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="442.507925" y="113.67125" transform="rotate(-0 442.507925 113.67125)">10</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8"/>
+   <g id="LineCollection_20">
+    <path d="M 351.726792 105.77125 
+L 351.726792 76.177917 
+" clip-path="url(#p58330e99cd)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_21">
+    <path d="M 361.813585 105.77125 
+L 361.813585 99.852583 
+" clip-path="url(#p58330e99cd)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_22">
+    <path d="M 377.801151 105.77125 
+L 377.801151 79.13725 
+" clip-path="url(#p58330e99cd)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_23">
+    <path d="M 413.962302 105.77125 
+L 413.962302 92.750183 
+" clip-path="url(#p58330e99cd)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 341.64 105.77125 
+L 448.56 105.77125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(388.465087 26.114812)">non-integer order</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(395.407462 33.685125)">with harmonics</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="341.64" y="11.99125" transform="rotate(-0 341.64 11.99125)">Bearing, outer race</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_10">
+    <path d="M 6.48 224.09125 
+L 113.4 224.09125 
+L 113.4 135.31125 
+L 6.48 135.31125 
+L 6.48 224.09125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_41">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m08df300ff0" x="16.566792" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_49">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="16.566792" y="231.99125" transform="rotate(-0 16.566792 231.99125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_42">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#m08df300ff0" x="26.653585" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_50">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="26.653585" y="231.99125" transform="rotate(-0 26.653585 231.99125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_43">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#m08df300ff0" x="36.740377" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_51">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="36.740377" y="231.99125" transform="rotate(-0 36.740377 231.99125)">3</text>
+     </g>
+    </g>
+    <g id="xtick_44">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#m08df300ff0" x="46.82717" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_52">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="46.82717" y="231.99125" transform="rotate(-0 46.82717 231.99125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_45">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#m08df300ff0" x="56.913962" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="56.913962" y="231.99125" transform="rotate(-0 56.913962 231.99125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_46">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#m08df300ff0" x="67.000755" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="67.000755" y="231.99125" transform="rotate(-0 67.000755 231.99125)">6</text>
+     </g>
+    </g>
+    <g id="xtick_47">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#m08df300ff0" x="77.087547" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_55">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="77.087547" y="231.99125" transform="rotate(-0 77.087547 231.99125)">7</text>
+     </g>
+    </g>
+    <g id="xtick_48">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#m08df300ff0" x="87.17434" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_56">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="87.17434" y="231.99125" transform="rotate(-0 87.17434 231.99125)">8</text>
+     </g>
+    </g>
+    <g id="xtick_49">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#m08df300ff0" x="97.261132" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_57">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="97.261132" y="231.99125" transform="rotate(-0 97.261132 231.99125)">9</text>
+     </g>
+    </g>
+    <g id="xtick_50">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#m08df300ff0" x="107.347925" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_58">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="107.347925" y="231.99125" transform="rotate(-0 107.347925 231.99125)">10</text>
+     </g>
+    </g>
+    <g id="text_59">
+     <text style="font-size: 7.2px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="59.94" y="242.356375" transform="rotate(-0 59.94 242.356375)">order (× running speed)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10"/>
+   <g id="LineCollection_24">
+    <path d="M 16.566792 224.09125 
+L 16.566792 194.497917 
+" clip-path="url(#p6823e9f1dc)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_25">
+    <path d="M 26.653585 224.09125 
+L 26.653585 218.172583 
+" clip-path="url(#p6823e9f1dc)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_26">
+    <path d="M 77.087547 224.09125 
+L 77.087547 176.741917 
+" clip-path="url(#p6823e9f1dc)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 6.48 224.09125 
+L 113.4 224.09125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(73.852775 144.42525)">blades × 1X</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(64.293463 151.995562)">(here 7 vanes)</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="6.48" y="130.31125" transform="rotate(-0 6.48 130.31125)">Blade or vane pass</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_12">
+    <path d="M 118.2 224.09125 
+L 225.12 224.09125 
+L 225.12 135.31125 
+L 118.2 135.31125 
+L 118.2 224.09125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_11">
+    <g id="xtick_51">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#m08df300ff0" x="128.286792" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_62">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="128.286792" y="231.99125" transform="rotate(-0 128.286792 231.99125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_52">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#m08df300ff0" x="138.373585" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_63">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="138.373585" y="231.99125" transform="rotate(-0 138.373585 231.99125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_53">
+     <g id="line2d_55">
+      <g>
+       <use xlink:href="#m08df300ff0" x="148.460377" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_64">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="148.460377" y="231.99125" transform="rotate(-0 148.460377 231.99125)">3</text>
+     </g>
+    </g>
+    <g id="xtick_54">
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#m08df300ff0" x="158.54717" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_65">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="158.54717" y="231.99125" transform="rotate(-0 158.54717 231.99125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_55">
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#m08df300ff0" x="168.633962" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_66">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="168.633962" y="231.99125" transform="rotate(-0 168.633962 231.99125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_56">
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#m08df300ff0" x="178.720755" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_67">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="178.720755" y="231.99125" transform="rotate(-0 178.720755 231.99125)">6</text>
+     </g>
+    </g>
+    <g id="xtick_57">
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#m08df300ff0" x="188.807547" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_68">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="188.807547" y="231.99125" transform="rotate(-0 188.807547 231.99125)">7</text>
+     </g>
+    </g>
+    <g id="xtick_58">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#m08df300ff0" x="198.89434" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_69">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="198.89434" y="231.99125" transform="rotate(-0 198.89434 231.99125)">8</text>
+     </g>
+    </g>
+    <g id="xtick_59">
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#m08df300ff0" x="208.981132" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_70">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="208.981132" y="231.99125" transform="rotate(-0 208.981132 231.99125)">9</text>
+     </g>
+    </g>
+    <g id="xtick_60">
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#m08df300ff0" x="219.067925" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_71">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="219.067925" y="231.99125" transform="rotate(-0 219.067925 231.99125)">10</text>
+     </g>
+    </g>
+    <g id="text_72">
+     <text style="font-size: 7.2px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="171.66" y="242.356375" transform="rotate(-0 171.66 242.356375)">order (× running speed)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_12"/>
+   <g id="LineCollection_27">
+    <path d="M 128.286792 224.09125 
+L 128.286792 194.497917 
+" clip-path="url(#pbf364b7e9d)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_28">
+    <path d="M 138.373585 224.09125 
+L 138.373585 219.356317 
+" clip-path="url(#pbf364b7e9d)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_29">
+    <path d="M 159.051509 224.09125 
+L 159.051509 188.57925 
+" clip-path="url(#pbf364b7e9d)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 118.2 224.09125 
+L 225.12 224.09125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(163.4579 144.42525)">100 Hz line beside</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(186.009462 151.995562)">a harmonic</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="118.2" y="130.31125" transform="rotate(-0 118.2 130.31125)">Electrical, 2 × line</text>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_14">
+    <path d="M 229.92 224.09125 
+L 336.84 224.09125 
+L 336.84 135.31125 
+L 229.92 135.31125 
+L 229.92 224.09125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_13">
+    <g id="xtick_61">
+     <g id="line2d_63">
+      <g>
+       <use xlink:href="#m08df300ff0" x="240.006792" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_75">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="240.006792" y="231.99125" transform="rotate(-0 240.006792 231.99125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_62">
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#m08df300ff0" x="250.093585" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_76">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="250.093585" y="231.99125" transform="rotate(-0 250.093585 231.99125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_63">
+     <g id="line2d_65">
+      <g>
+       <use xlink:href="#m08df300ff0" x="260.180377" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_77">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="260.180377" y="231.99125" transform="rotate(-0 260.180377 231.99125)">3</text>
+     </g>
+    </g>
+    <g id="xtick_64">
+     <g id="line2d_66">
+      <g>
+       <use xlink:href="#m08df300ff0" x="270.26717" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_78">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="270.26717" y="231.99125" transform="rotate(-0 270.26717 231.99125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_65">
+     <g id="line2d_67">
+      <g>
+       <use xlink:href="#m08df300ff0" x="280.353962" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_79">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="280.353962" y="231.99125" transform="rotate(-0 280.353962 231.99125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_66">
+     <g id="line2d_68">
+      <g>
+       <use xlink:href="#m08df300ff0" x="290.440755" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_80">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="290.440755" y="231.99125" transform="rotate(-0 290.440755 231.99125)">6</text>
+     </g>
+    </g>
+    <g id="xtick_67">
+     <g id="line2d_69">
+      <g>
+       <use xlink:href="#m08df300ff0" x="300.527547" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_81">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="300.527547" y="231.99125" transform="rotate(-0 300.527547 231.99125)">7</text>
+     </g>
+    </g>
+    <g id="xtick_68">
+     <g id="line2d_70">
+      <g>
+       <use xlink:href="#m08df300ff0" x="310.61434" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_82">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="310.61434" y="231.99125" transform="rotate(-0 310.61434 231.99125)">8</text>
+     </g>
+    </g>
+    <g id="xtick_69">
+     <g id="line2d_71">
+      <g>
+       <use xlink:href="#m08df300ff0" x="320.701132" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_83">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="320.701132" y="231.99125" transform="rotate(-0 320.701132 231.99125)">9</text>
+     </g>
+    </g>
+    <g id="xtick_70">
+     <g id="line2d_72">
+      <g>
+       <use xlink:href="#m08df300ff0" x="330.787925" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_84">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="330.787925" y="231.99125" transform="rotate(-0 330.787925 231.99125)">10</text>
+     </g>
+    </g>
+    <g id="text_85">
+     <text style="font-size: 7.2px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="283.38" y="242.356375" transform="rotate(-0 283.38 242.356375)">order (× running speed)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_14"/>
+   <g id="LineCollection_30">
+    <path d="M 234.257321 224.09125 
+L 234.257321 191.538583 
+" clip-path="url(#pdcabceee60)" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_31">
+    <path d="M 240.006792 224.09125 
+L 240.006792 176.741917 
+" clip-path="url(#pdcabceee60)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="LineCollection_32">
+    <path d="M 250.093585 224.09125 
+L 250.093585 218.172583 
+" clip-path="url(#pdcabceee60)" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 229.92 224.09125 
+L 336.84 224.09125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(283.157275 144.42525)">a line below 1X:</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(285.357712 151.995562)">whirl, belt, rub</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="229.92" y="130.31125" transform="rotate(-0 229.92 130.31125)">Sub-synchronous</text>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_16">
+    <path d="M 341.64 224.09125 
+L 448.56 224.09125 
+L 448.56 135.31125 
+L 341.64 135.31125 
+L 341.64 224.09125 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_15">
+    <g id="xtick_71">
+     <g id="line2d_73">
+      <g>
+       <use xlink:href="#m08df300ff0" x="345.513913" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_88">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="345.513913" y="231.99125" transform="rotate(-0 345.513913 231.99125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_72">
+     <g id="line2d_74">
+      <g>
+       <use xlink:href="#m08df300ff0" x="361.009565" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_89">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="361.009565" y="231.99125" transform="rotate(-0 361.009565 231.99125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_73">
+     <g id="line2d_75">
+      <g>
+       <use xlink:href="#m08df300ff0" x="380.37913" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_90">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="380.37913" y="231.99125" transform="rotate(-0 380.37913 231.99125)">10</text>
+     </g>
+    </g>
+    <g id="xtick_74">
+     <g id="line2d_76">
+      <g>
+       <use xlink:href="#m08df300ff0" x="399.748696" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_91">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="399.748696" y="231.99125" transform="rotate(-0 399.748696 231.99125)">15</text>
+     </g>
+    </g>
+    <g id="xtick_75">
+     <g id="line2d_77">
+      <g>
+       <use xlink:href="#m08df300ff0" x="419.118261" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_92">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="419.118261" y="231.99125" transform="rotate(-0 419.118261 231.99125)">20</text>
+     </g>
+    </g>
+    <g id="xtick_76">
+     <g id="line2d_78">
+      <g>
+       <use xlink:href="#m08df300ff0" x="430.74" y="224.09125" style="fill: #14181d; stroke: #14181d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_93">
+      <text style="font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="430.74" y="231.99125" transform="rotate(-0 430.74 231.99125)">23</text>
+     </g>
+    </g>
+    <g id="text_94">
+     <text style="font-size: 7.2px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: middle; fill: #14181d" x="395.1" y="242.356375" transform="rotate(-0 395.1 242.356375)">order (× running speed)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_16"/>
+   <g id="LineCollection_33">
+    <path d="M 345.513913 224.09125 
+L 345.513913 197.45725 
+" clip-path="url(#p7c95f40084)" style="fill: none; stroke: #1f5fa8; stroke-width: 1.6"/>
+   </g>
+   <g id="LineCollection_34">
+    <path d="M 422.992174 224.09125 
+L 422.992174 215.805117 
+" clip-path="url(#p7c95f40084)" style="fill: none; stroke: #c2501f; stroke-width: 1.6"/>
+   </g>
+   <g id="LineCollection_35">
+    <path d="M 426.866087 224.09125 
+L 426.866087 206.33525 
+" clip-path="url(#p7c95f40084)" style="fill: none; stroke: #c2501f; stroke-width: 1.6"/>
+   </g>
+   <g id="LineCollection_36">
+    <path d="M 430.74 224.09125 
+L 430.74 176.741917 
+" clip-path="url(#p7c95f40084)" style="fill: none; stroke: #c2501f; stroke-width: 1.6"/>
+   </g>
+   <g id="LineCollection_37">
+    <path d="M 434.613913 224.09125 
+L 434.613913 205.151517 
+" clip-path="url(#p7c95f40084)" style="fill: none; stroke: #c2501f; stroke-width: 1.6"/>
+   </g>
+   <g id="LineCollection_38">
+    <path d="M 438.487826 224.09125 
+L 438.487826 216.98885 
+" clip-path="url(#p7c95f40084)" style="fill: none; stroke: #c2501f; stroke-width: 1.6"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 341.64 224.09125 
+L 448.56 224.09125 
+" style="fill: none; stroke: #14181d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(396.6134 144.42525)">teeth × 1X with</text>
+    <text style="font-size: 6.8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; fill: #b4500f" transform="translate(397.703525 151.995562)">± 1X sidebands</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 8px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="341.64" y="130.31125" transform="rotate(-0 341.64 130.31125)">Gear mesh</text>
+   </g>
+  </g>
+  <g id="text_97">
+   <text style="font-style: italic; font-size: 6.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: end; fill: #7b828c" x="454.9032" y="256.89825" transform="rotate(-0 454.9032 256.89825)">schematic spectra, not measurements</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_79">
+    <path d="M 158.638719 251.262719 
+L 163.078719 251.262719 
+L 167.518719 251.262719 
+" style="fill: none; stroke: #c2501f; stroke-width: 2"/>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="173.438719" y="253.852719" transform="rotate(-0 173.438719 253.852719)">the telltale lines</text>
+   </g>
+   <g id="line2d_80">
+    <path d="M 244.38275 251.262719 
+L 248.82275 251.262719 
+L 253.26275 251.262719 
+" style="fill: none; stroke: #1f5fa8; stroke-width: 2"/>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7.4px; font-family: 'Sitka Small', 'Sitka', 'Georgia', 'DejaVu Serif'; text-anchor: start; fill: #14181d" x="259.18275" y="253.852719" transform="rotate(-0 259.18275 253.852719)">other lines</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p16c4a7c2c3">
+   <rect x="6.48" y="16.99125" width="106.92" height="88.78"/>
+  </clipPath>
+  <clipPath id="p078e2bb4f7">
+   <rect x="118.2" y="16.99125" width="106.92" height="88.78"/>
+  </clipPath>
+  <clipPath id="p5985237814">
+   <rect x="229.92" y="16.99125" width="106.92" height="88.78"/>
+  </clipPath>
+  <clipPath id="p58330e99cd">
+   <rect x="341.64" y="16.99125" width="106.92" height="88.78"/>
+  </clipPath>
+  <clipPath id="p6823e9f1dc">
+   <rect x="6.48" y="135.31125" width="106.92" height="88.78"/>
+  </clipPath>
+  <clipPath id="pbf364b7e9d">
+   <rect x="118.2" y="135.31125" width="106.92" height="88.78"/>
+  </clipPath>
+  <clipPath id="pdcabceee60">
+   <rect x="229.92" y="135.31125" width="106.92" height="88.78"/>
+  </clipPath>
+  <clipPath id="p7c95f40084">
+   <rect x="341.64" y="135.31125" width="106.92" height="88.78"/>
+  </clipPath>
+ </defs>
+</svg>
