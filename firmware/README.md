@@ -111,8 +111,11 @@ same files as the IDE.
    64 KB of the internal flash. A normal upload only rewrites the pages of the
    new sketch, so this data usually survives firmware updates.
    **System ▸ Factory reset** or the `defaults` command start from scratch.
-3. Monitoring starts automatically (`mon.auto`): capture, analyse, show and
-   repeat. With the default 800 Hz × 2048 samples, one capture takes about 2.6 s.
+3. The device starts **idle** and records nothing until you start it: click the
+   knob on the Dashboard and choose **Start recording** (capture, analyse, show
+   and repeat), or **Measure once**. With **Auto record** (`mon.auto`) on, it
+   starts recording at power-up. With the default 800 Hz × 2048 samples, one
+   capture takes about 2.6 s.
 4. The device advertises over Bluetooth as **`MachineMedic-XXXX`**, where XXXX
    is taken from the chip ID. Set `ble.name` to rename it (reboot needed).
    Open the desktop app (`desktop/README.md`) and click *Bluetooth* or *USB*.

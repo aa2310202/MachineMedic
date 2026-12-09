@@ -8,7 +8,9 @@
 [![Release](https://img.shields.io/github/v/release/aa2310202/MachineMedic)](https://github.com/aa2310202/MachineMedic/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**[The manual (PDF)](docs/manual/MachineMedic-Manual.pdf)** · **[Download MachineMedic.exe](https://github.com/aa2310202/MachineMedic/releases/latest)**
+**[The manual (PDF)](docs/manual/MachineMedic-Manual.pdf)** · **[Download MachineMedic.exe](https://github.com/aa2310202/MachineMedic/releases/latest)** · **[Installation guide](#installation-guide)**
+
+<p align="center"><img src="docs/images/prototype/machinemedic-thumbnail.png" alt="The MachineMedic device next to the MachineMedic Desktop dashboard" width="880"></p>
 
 MachineMedic is built around an **Arduino Nano 33 BLE Sense** (Rev1 or Rev2, nRF52840). It screws onto a machine
 through a nut in its floor and measures structure-borne vibration (ADXL345 plus the onboard IMU) and airborne
@@ -21,6 +23,14 @@ raises alarms. Results show on a 1.44" 128 x 128 colour TFT (or a 1.3" 128 x 64 
 or USB to the Windows desktop app (`MachineMedic.exe`). The desktop
 app's **Test Bench** plots exactly the sensors and views you choose (for example both accelerometers as live
 waveforms and spectra), live or from a timed measurement.
+
+<p align="center">
+  <img src="docs/images/prototype/device-in-hand.png" alt="The MachineMedic prototype held in one hand, starting up" width="49%">
+  <img src="docs/images/prototype/device-top.png" alt="The MachineMedic prototype: case, cover, display window and knob" width="44%">
+</p>
+
+*The built prototype: a 3D-printed PLA case of 70.9 x 70.9 x 60 mm with its cover, the 1.3" OLED display and the
+encoder knob on the front. Left: starting up with firmware 1.4.0.*
 
 ![OLED screens](docs/images/oled/contact-sheet.png)
 
@@ -109,7 +119,7 @@ More screenshots of the desktop app are in [desktop/README.md](desktop/README.md
 |------|-------|
 | Arduino Nano 33 BLE Sense Rev2 (Rev1 also works) | nRF52840, onboard IMU, PDM mic, temperature / humidity / pressure |
 | ADXL345 module (Keyestudio KS0012) | I2C. With the OLED instead of the TFT, an 8-pin GY-291 board on SPI gives a 3200 Hz output rate |
-| 1.44 in 128 x 128 colour TFT (ST7735S, "Nokia 5110" footprint) | SPI; a 1.3 in 128 x 64 I2C OLED (SH1106 / SSD1306) works instead |
+| 1.44 in 128 x 128 colour TFT (ST7735S, "Nokia 5110" footprint) | SPI; a 1.3 in 128 x 64 I2C OLED (SH1106 / SSD1306) works instead (the prototype in the photos uses the OLED) |
 | KY-040 rotary encoder | rotate = change screen, press = select, long press = menu |
 | KY-037-type microphone module (electret capsule) | AO straight to A0, read by the nRF52840 SAADC with an automatic range; an optional circuit gives about 10x finer resolution |
 | 1200 mAh Li-ion cell + TP4056 USB-C charger, slide switch, Schottky diode | see the power section of the hardware guide |
@@ -119,31 +129,68 @@ Full bill of materials, pin map, power design, microphone front-end and assembly
 [hardware/README.md](hardware/README.md) and [hardware/BOM.csv](hardware/BOM.csv). The circuit as a
 drawing: [hardware/schematic.svg](hardware/schematic.svg).
 
-## Quick start
+## Installation guide
 
-1. **Identify your board revision.** Flash `firmware/hardware-tests/01_I2C_Scanner`: a BMI270 at 0x68 means Rev2,
-   an LSM9DS1 at 0x6B means Rev1. Rev1 needs a 5 V boost module instead of the diode (see the BOM).
-2. **Breadboard and bring up** each module with the test sketches, step by step:
-   [docs/bring-up.md](docs/bring-up.md).
-3. **Flash the firmware.** Board package `arduino:mbed_nano` 4.5.0 plus three pinned libraries, then upload
-   `firmware/MachineMedic`. See [firmware/README.md](firmware/README.md) (Arduino IDE, arduino-cli or PlatformIO).
-4. **Mount and measure.** Screw the case onto the machine, hold the mic module near the bearing housing, set the
-   machine profile (RPM, bearing, gear teeth, blades) in the menu. The device starts idle: click the knob on the
-   Dashboard, check which sensors the Record page lists as on, and choose **Start recording** (or double-click on
-   a live screen for one measurement). Read the Dashboard, Spectrum (click for the cursor), Peaks and Bands
-   screens. For automatic fault detection: main menu > **Automatic Diagnostic** > Setup (Auto or Machine details)
-   > **Start**.
-5. **Open the desktop app** (Windows): download `MachineMedic.exe` from the latest
-   [release](https://github.com/aa2310202/MachineMedic/releases/latest), or double-click `desktop\build.bat` once to build
-   `desktop\dist\MachineMedic.exe` (it needs Python 3.10+ on the build PC, see
-   [desktop/README.md](desktop/README.md)). Start it and click **USB**, **Bluetooth** or **Demo**. The exe is
-   not code-signed, so Windows SmartScreen asks once before it runs. Overview,
-   Vibration, **Six Bands** and Acoustic show the measurements as numbers; **Measurement setup** changes the sample
-   rate, samples, window and the rest; the **Test Bench** shows the sensors you pick, live or from a measurement of
-   N seconds; **Automatic Diagnostic** is its own page.
-6. **No hardware yet?** Click **Demo** in the desktop app: its built-in simulator plays a machine with a fault
-   you choose (healthy, unbalance, misalignment, bearing outer race, cavitation and more), and every page works
-   as with a real device.
+From the download to the first saved measurement. If you are building the device yourself, assemble and test it
+first with the [hardware guide](hardware/README.md) and the [bring-up guide](docs/bring-up.md).
+
+### 1. Download
+
+| What | Where |
+|------|-------|
+| The Windows app **`MachineMedic.exe`** and the **manual** (PDF) | The [latest release](https://github.com/aa2310202/MachineMedic/releases/latest): open **Assets** and click the file names |
+| The **firmware** for the device | This repository: **Code > Download ZIP**, then unzip it (or `git clone https://github.com/aa2310202/MachineMedic.git`). The firmware is the folder `firmware/MachineMedic` |
+| **Arduino IDE 2**, to put the firmware on the device | [arduino.cc/en/software](https://www.arduino.cc/en/software) |
+
+### 2. Flash the firmware (once per device)
+
+1. In the Arduino IDE, open **Tools > Board > Boards Manager** and install **Arduino Mbed OS Nano Boards**,
+   version 4.5.0.
+2. Open **Tools > Manage Libraries** and install **ArduinoBLE** version **2.1.1** (exactly this version), **U8g2**
+   and **Arduino_BMI270_BMM150**.
+3. Open `firmware/MachineMedic/MachineMedic.ino` from the unzipped folder.
+4. Connect the Nano's micro-USB socket to the PC with a data cable. Choose **Tools > Board > Arduino Mbed OS Nano
+   Boards > Arduino Nano 33 BLE** and the port, then click **Upload**. The first build takes a few minutes. If the
+   upload fails, double-tap the Nano's reset button and upload again. Details: [firmware/README.md](firmware/README.md).
+
+### 3. Switch the device on
+
+Charge the cell through the USB-C socket of the charger module (the Nano's micro-USB is for data only), then slide
+the switch to ON. The start screen names each sensor as it is found; then the Dashboard appears with **IDLE** at
+the bottom. The device records nothing until you start it.
+
+### 4. Start the app
+
+`MachineMedic.exe` needs no installation: copy it anywhere on a Windows 10 or 11 PC (64-bit) and double-click it.
+The file is not code-signed, so the first time Windows SmartScreen asks: click **More info > Run anyway**.
+
+### 5. Connect the device to the app
+
+* **By cable:** connect the Nano's micro-USB socket to the PC with a data cable and click **USB**. With one board
+  plugged in, the app connects at once; otherwise it asks for the port. Close the Arduino Serial Monitor first: a
+  port can be open in only one program.
+* **By Bluetooth:** the PC needs Bluetooth 4.0 or newer. Click **Bluetooth**, wait for the scan and pick
+  **`MachineMedic-XXXX`**. Do not pair the device in the Windows settings; the app connects directly. The device's
+  status bar then shows a filled Bluetooth symbol.
+* **No device yet?** Click **Demo**: a built-in simulator plays a machine with the fault you choose.
+
+The app sets the device's clock when it connects and reconnects by itself if the link drops.
+
+### 6. Take a measurement
+
+With the machine stopped and locked out, screw the device onto a stud on the bearing housing, then start the
+machine. Enter the machine's speed on the app's **Machine** page (or in the device menu). Click **Measure once**
+on the **Overview** page for a single measurement, or **Record** to measure continuously. On the device itself,
+click the knob on the Dashboard and choose **Start recording**. The **Overview**, **Vibration**, **Six Bands**,
+**Acoustic** and **Test Bench** pages show the results.
+
+### 7. How the data is saved
+
+| Where | What is saved | How to get it out |
+|-------|---------------|-------------------|
+| **On the device**, in its internal flash memory | While it records: a trend record every 10 minutes (**Data log > Log interval**, 1 to 1,440 min) with the overall velocity, acceleration, crest factor, kurtosis, running speed, 1X and 2X, sound level and temperature. It holds 1,536 records (more than 10 days at the default interval); when it is full, the oldest are overwritten. Settings, calibration, machine profiles and baselines are kept too; all of this survives switching off and firmware updates | In the app: **Trends > Download log**, then **Export CSV**. From a terminal: `python tools/mm_cli.py log -o trend.csv` |
+| **In the app**, while it runs | Every result of the session, shown as history on the **Trends** page. It is kept in memory only and is lost when you close the app | Export it (next row) |
+| **On your PC**, when you export | **Vibration > CSV** (the spectrum), **Six Bands > Export CSV**, **Test Bench > Export** (CSV per sensor with a `_meta.json` holding the calibration, WAV sound, NumPy `.npz`, PNG pictures), sound clips as WAV on the **Acoustic** page, and the settings as a file on the **Settings** page | Saved to the folder you choose. Nothing is uploaded anywhere |
 
 ## How it works
 

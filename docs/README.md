@@ -12,6 +12,7 @@ Start with the top-level [README](../README.md). This folder holds the guides th
 | [diagnostics.md](diagnostics.md) | Every diagnosis rule, the fault-to-sensor matrix, limitations, validation results and references |
 | [protocol.md](protocol.md) | The BLE / USB protocol: commands, replies, events and binary frames |
 | [architecture.md](architecture.md) | Firmware architecture for contributors: layers, memory budget, loop order |
+| [images/prototype/](images/prototype/) | Photos of the built prototype |
 | [images/oled/README.md](images/oled/README.md) | All OLED screenshots with captions |
 | [images/tft/README.md](images/tft/README.md) | The screenshots of the 1.44" colour TFT |
 | [images/desktop/](images/desktop/) | Desktop app screenshots (Test Bench and pages) |
